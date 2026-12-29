@@ -1,0 +1,1295 @@
+{
+  "cast": {
+    "characters": [
+      {
+        "design_version": 1,
+        "id": "john",
+        "personality": "Overconfident fixer; recovers sheepishly"
+      },
+      {
+        "design_version": 1,
+        "id": "ram",
+        "personality": "Practical skeptic with a dry delivery"
+      },
+      {
+        "design_version": 1,
+        "id": "siva",
+        "personality": "Distracted opportunist with delayed reactions"
+      },
+      {
+        "design_version": 1,
+        "id": "priyanka",
+        "personality": "Observant wit who notices contradictions"
+      },
+      {
+        "design_version": 1,
+        "id": "aari",
+        "personality": "Experimenter who tests unusual solutions"
+      }
+    ],
+    "relationships": [
+      {
+        "a": "john",
+        "b": "ram",
+        "relation": "Ram checks John’s claims"
+      },
+      {
+        "a": "john",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "aari",
+        "relation": "Aari tests John’s inventions"
+      },
+      {
+        "a": "ram",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "siva",
+        "b": "priyanka",
+        "relation": "Priyanka spots Siva’s shortcuts"
+      },
+      {
+        "a": "siva",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "priyanka",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      }
+    ]
+  },
+  "ending": "அதுக்காக திறந்தா இன்னொரு அசைன்மென்ட்னு பேரு வெச்சிருக்கியே!",
+  "estimatedPaceFactor": 0.977,
+  "estimatedSeconds": 120.0,
+  "groups": [
+    [
+      [
+        "john",
+        "ஃபைனல் ஃபைல் எது? இங்க பதினொரு ஃபைனல் இருக்கு!"
+      ],
+      [
+        "priyanka",
+        "ஒவ்வொரு தடவையும் நீ முடிச்சிட்டேன்னு சொன்னதுக்கு ஒரு ஃபைல்."
+      ],
+      [
+        "ram",
+        "ஒரு நிமிஷம். இங்க எல்லாமே ஒரே பேரு போல இருக்கே. வித்தியாசம் என்ன?"
+      ],
+      [
+        "siva",
+        "கடைசியில ஒரு பூஜ்ஜியம் சேர்த்தேன். அடுத்தவன் இன்னொரு பூஜ்ஜியம் சேர்த்தான்."
+      ],
+      [
+        "aari",
+        "அதுல ஆறு பூஜ்ஜியம் இருக்கிறதுதான் கடைசி ஃபைலா?"
+      ],
+      [
+        "john",
+        "இல்ல. அதுக்கு மேல எண்ண முடியாம மறுபடியும் ஒண்ணுல ஆரம்பிச்சேன்."
+      ]
+    ],
+    [
+      [
+        "siva",
+        "“கை தட்டாதீங்க!” டெமோல மைக் அதோட சத்தத்தையே கேட்டுச்சு. இப்ப ஃபைல் பேரை நம்பாம உள்ளே பார்ப்போம்."
+      ],
+      [
+        "siva",
+        "இன்னொரு வழி இருக்கு. தலைப்பைப் பார்த்தா நான் எழுதினது தெரியும்."
+      ],
+      [
+        "priyanka",
+        "எப்படிடா? எல்லாருக்கும் ஒரே தலைப்பு தானே கொடுத்தாங்க?"
+      ],
+      [
+        "siva",
+        "எல்லாரும் தலைப்புக்குக் கீழே கோடு போட்டிருப்பாங்க. நான் மேல போட்டேன்."
+      ],
+      [
+        "ram",
+        "அதுக்குத்தான் ஒரு மணி நேரம் லேப்டாப்பைக் குடுக்காம வெச்சிருந்தியா?"
+      ],
+      [
+        "aari",
+        "அசைன்மென்ட் அனுப்ப இன்னும் பத்து நிமிஷம் தான் இருக்கு."
+      ],
+      [
+        "ram",
+        "தேதி பார்த்து கடைசியாக மாத்தினதை எடு."
+      ]
+    ],
+    [
+      [
+        "siva",
+        "அதுல தலைப்பு மட்டும் இருக்கு. நான் ஃபான்ட் மாத்தினேன்."
+      ],
+      [
+        "aari",
+        "நேத்து யாருக்கு கடைசியா ஃபைலை அனுப்பினே? அவங்ககிட்ட கேட்கலாம்."
+      ],
+      [
+        "john",
+        "எனக்கே மெயில் பண்ணிக்கிட்டேன். பாதுகாப்புக்கு இன்னொரு காப்பி."
+      ],
+      [
+        "priyanka",
+        "மெயில் திறந்து பாரு. இணைப்பு எங்க இருக்கு?"
+      ],
+      [
+        "john",
+        "இணைக்க மறந்துட்டேன். ஆனா தலைப்புல முக்கியம்னு போட்டிருக்கேன்."
+      ],
+      [
+        "john",
+        "சைஸ் அதிகமா இருக்கிறதைப் பார்ப்போம். அதான் முழுசா இருக்கும்."
+      ]
+    ],
+    [
+      [
+        "priyanka",
+        "அதுல உன் போட்டோ நாலு மெகாபைட். பதில் ஒரு வரி."
+      ],
+      [
+        "siva",
+        "நம்ம கேள்விக்கு யாராவது பதில் எழுதினது நிச்சயம் தானே?"
+      ],
+      [
+        "priyanka",
+        "நான் ஆறு பக்கம் எழுதினேன். ஆரி அட்டவணை போட்டான்."
+      ],
+      [
+        "ram",
+        "நான் வரைபடம் போட்டேன். ஜான், நீ என்ன செஞ்சே?"
+      ],
+      [
+        "john",
+        "எல்லாத்தையும் ஒரே ஃபைலா சேத்தேன். அதை மட்டும் தான் இப்ப தேடுறோம்."
+      ],
+      [
+        "aari",
+        "கேள்வியில இருக்கிற ஒரு வார்த்தையைத் தேடினா என்ன?"
+      ]
+    ],
+    [
+      [
+        "ram",
+        "கிடைச்சிடுச்சு! பன்னிரண்டு பக்கம். அட்டவணையும் இருக்கு."
+      ],
+      [
+        "priyanka",
+        "அடுத்த தடவை அசைன்மென்ட் மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்."
+      ],
+      [
+        "siva",
+        "அனுப்பிட்டேன். ஆனா அந்த ஃபைலுக்கு ஏன் அந்தப் பேரு?"
+      ]
+    ],
+    [
+      [
+        "john",
+        "யாரும் தெரியாம அழிச்சிடக் கூடாதுன்னு வெச்சேன்."
+      ],
+      [
+        "ram",
+        "அதுக்காக திறந்தா இன்னொரு அசைன்மென்ட்னு பேரு வெச்சிருக்கியே!"
+      ]
+    ]
+  ],
+  "history": [
+    {
+      "ending": "முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்.",
+      "number": 1,
+      "summary": "யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும். சிவா, இங்கே பாரு. அதோட வணக்கத்தையே மைக் திரும்பக் கேக்குது! பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற.",
+      "thread": {
+        "fromEpisode": 1,
+        "owner": "siva",
+        "task": "Check the next group decision"
+      },
+      "title": "கை தட்டாதீங்க!"
+    }
+  ],
+  "number": 2,
+  "owner": "priyanka",
+  "premise": "assignment",
+  "readingSeconds": 117.2,
+  "resolved": [
+    1
+  ],
+  "rounds": [],
+  "scenes": [
+    {
+      "background": "lab-01",
+      "beat": "Hook",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 759,
+      "id": "s01",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "recoil",
+          "camera": "reaction",
+          "dialogue": "ஃபைனல் ஃபைல் எது? இங்க பதினொரு ஃபைனல் இருக்கு!",
+          "endFrame": 118,
+          "estimatedSeconds": 3.92,
+          "expression": "surprise",
+          "gesture": "raised hands",
+          "id": "b001",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 0
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "question",
+          "dialogue": "ஒவ்வொரு தடவையும் நீ முடிச்சிட்டேன்னு சொன்னதுக்கு ஒரு ஃபைல்.",
+          "endFrame": 235,
+          "estimatedSeconds": 3.92,
+          "expression": "surprise",
+          "gesture": "rest",
+          "id": "b002",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 118
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "ஒரு நிமிஷம். இங்க எல்லாமே ஒரே பேரு போல இருக்கே. வித்தியாசம் என்ன?",
+          "endFrame": 393,
+          "estimatedSeconds": 5.27,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b003",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 235
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "கடைசியில ஒரு பூஜ்ஜியம் சேர்த்தேன். அடுத்தவன் இன்னொரு பூஜ்ஜியம் சேர்த்தான்.",
+          "endFrame": 524,
+          "estimatedSeconds": 4.37,
+          "expression": "surprise",
+          "gesture": "right hand",
+          "id": "b004",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 393
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "அதுல ஆறு பூஜ்ஜியம் இருக்கிறதுதான் கடைசி ஃபைலா?",
+          "endFrame": 628,
+          "estimatedSeconds": 3.47,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b005",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 524
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "reaction",
+          "dialogue": "இல்ல. அதுக்கு மேல எண்ண முடியாம மறுபடியும் ஒண்ணுல ஆரம்பிச்சேன்.",
+          "endFrame": 759,
+          "estimatedSeconds": 4.37,
+          "expression": "surprise",
+          "gesture": "open palm",
+          "id": "b006",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 628
+        }
+      ],
+      "startFrame": 0
+    },
+    {
+      "background": "lab-01",
+      "beat": "Setup",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1650,
+      "id": "s02",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "“கை தட்டாதீங்க!” டெமோல மைக் அதோட சத்தத்தையே கேட்டுச்சு. இப்ப ஃபைல் பேரை நம்பாம உள்ளே பார்ப்போம்.",
+          "endFrame": 958,
+          "estimatedSeconds": 6.61,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b007",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 759
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "இன்னொரு வழி இருக்கு. தலைப்பைப் பார்த்தா நான் எழுதினது தெரியும்.",
+          "endFrame": 1089,
+          "estimatedSeconds": 4.37,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b008",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 958
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "எப்படிடா? எல்லாருக்கும் ஒரே தலைப்பு தானே கொடுத்தாங்க?",
+          "endFrame": 1193,
+          "estimatedSeconds": 3.47,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b009",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 1089
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "எல்லாரும் தலைப்புக்குக் கீழே கோடு போட்டிருப்பாங்க. நான் மேல போட்டேன்.",
+          "endFrame": 1324,
+          "estimatedSeconds": 4.37,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b010",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1193
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "அதுக்குத்தான் ஒரு மணி நேரம் லேப்டாப்பைக் குடுக்காம வெச்சிருந்தியா?",
+          "endFrame": 1442,
+          "estimatedSeconds": 3.92,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b011",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1324
+        },
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "அசைன்மென்ட் அனுப்ப இன்னும் பத்து நிமிஷம் தான் இருக்கு.",
+          "endFrame": 1559,
+          "estimatedSeconds": 3.92,
+          "expression": "neutral",
+          "gesture": "index",
+          "id": "b012",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 1442
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "தேதி பார்த்து கடைசியாக மாத்தினதை எடு.",
+          "endFrame": 1650,
+          "estimatedSeconds": 3.02,
+          "expression": "neutral",
+          "gesture": "both palms",
+          "id": "b013",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1559
+        }
+      ],
+      "startFrame": 759
+    },
+    {
+      "background": "lab-01",
+      "beat": "Conflict",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 2315,
+      "id": "s03",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "அதுல தலைப்பு மட்டும் இருக்கு. நான் ஃபான்ட் மாத்தினேன்.",
+          "endFrame": 1768,
+          "estimatedSeconds": 3.92,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b014",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1650
+        },
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "நேத்து யாருக்கு கடைசியா ஃபைலை அனுப்பினே? அவங்ககிட்ட கேட்கலாம்.",
+          "endFrame": 1885,
+          "estimatedSeconds": 3.92,
+          "expression": "confused",
+          "gesture": "index",
+          "id": "b015",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 1768
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "எனக்கே மெயில் பண்ணிக்கிட்டேன். பாதுகாப்புக்கு இன்னொரு காப்பி.",
+          "endFrame": 1989,
+          "estimatedSeconds": 3.47,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b016",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 1885
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "மெயில் திறந்து பாரு. இணைப்பு எங்க இருக்கு?",
+          "endFrame": 2094,
+          "estimatedSeconds": 3.47,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b017",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 1989
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "இணைக்க மறந்துட்டேன். ஆனா தலைப்புல முக்கியம்னு போட்டிருக்கேன்.",
+          "endFrame": 2198,
+          "estimatedSeconds": 3.47,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b018",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2094
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "சைஸ் அதிகமா இருக்கிறதைப் பார்ப்போம். அதான் முழுசா இருக்கும்.",
+          "endFrame": 2315,
+          "estimatedSeconds": 3.92,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b019",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2198
+        }
+      ],
+      "startFrame": 1650
+    },
+    {
+      "background": "lab-01",
+      "beat": "Escalation",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 3052,
+      "id": "s04",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "அதுல உன் போட்டோ நாலு மெகாபைட். பதில் ஒரு வரி.",
+          "endFrame": 2446,
+          "estimatedSeconds": 4.37,
+          "expression": "skeptical",
+          "gesture": "index",
+          "id": "b020",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 2315
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "நம்ம கேள்விக்கு யாராவது பதில் எழுதினது நிச்சயம் தானே?",
+          "endFrame": 2564,
+          "estimatedSeconds": 3.92,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b021",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 2446
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "நான் ஆறு பக்கம் எழுதினேன். ஆரி அட்டவணை போட்டான்.",
+          "endFrame": 2682,
+          "estimatedSeconds": 3.92,
+          "expression": "skeptical",
+          "gesture": "rest",
+          "id": "b022",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 2564
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "நான் வரைபடம் போட்டேன். ஜான், நீ என்ன செஞ்சே?",
+          "endFrame": 2804,
+          "estimatedSeconds": 4.07,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b023",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 2682
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "எல்லாத்தையும் ஒரே ஃபைலா சேத்தேன். அதை மட்டும் தான் இப்ப தேடுறோம்.",
+          "endFrame": 2948,
+          "estimatedSeconds": 4.82,
+          "expression": "skeptical",
+          "gesture": "open palm",
+          "id": "b024",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2804
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "கேள்வியில இருக்கிற ஒரு வார்த்தையைத் தேடினா என்ன?",
+          "endFrame": 3052,
+          "estimatedSeconds": 3.47,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b025",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 2948
+        }
+      ],
+      "startFrame": 2315
+    },
+    {
+      "background": "lab-01",
+      "beat": "Climax",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 3405,
+      "id": "s05",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "கிடைச்சிடுச்சு! பன்னிரண்டு பக்கம். அட்டவணையும் இருக்கு.",
+          "endFrame": 3143,
+          "estimatedSeconds": 3.02,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b026",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 3052
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "அடுத்த தடவை அசைன்மென்ட் மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்.",
+          "endFrame": 3288,
+          "estimatedSeconds": 4.82,
+          "expression": "smirk",
+          "gesture": "rest",
+          "id": "b027",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 3143
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "அனுப்பிட்டேன். ஆனா அந்த ஃபைலுக்கு ஏன் அந்தப் பேரு?",
+          "endFrame": 3405,
+          "estimatedSeconds": 3.92,
+          "expression": "skeptical",
+          "gesture": "both palms",
+          "id": "b028",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 3288
+        }
+      ],
+      "startFrame": 3052
+    },
+    {
+      "background": "lab-01",
+      "beat": "Resolution",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 3600,
+      "id": "s06",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "embarrass",
+          "camera": "reaction",
+          "dialogue": "யாரும் தெரியாம அழிச்சிடக் கூடாதுன்னு வெச்சேன்.",
+          "endFrame": 3496,
+          "estimatedSeconds": 3.02,
+          "expression": "smile",
+          "gesture": "hand to head",
+          "id": "b029",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 3405
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "அதுக்காக திறந்தா இன்னொரு அசைன்மென்ட்னு பேரு வெச்சிருக்கியே!",
+          "endFrame": 3600,
+          "estimatedSeconds": 3.47,
+          "expression": "smile",
+          "gesture": "both palms",
+          "id": "b030",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 3496
+        }
+      ],
+      "startFrame": 3405
+    }
+  ],
+  "schemaVersion": 1,
+  "script": "[Hook]\nJohn: ஃபைனல் ஃபைல் எது? இங்க பதினொரு ஃபைனல் இருக்கு!\nPriyanka: ஒவ்வொரு தடவையும் நீ முடிச்சிட்டேன்னு சொன்னதுக்கு ஒரு ஃபைல்.\nRam: ஒரு நிமிஷம். இங்க எல்லாமே ஒரே பேரு போல இருக்கே. வித்தியாசம் என்ன?\nSiva: கடைசியில ஒரு பூஜ்ஜியம் சேர்த்தேன். அடுத்தவன் இன்னொரு பூஜ்ஜியம் சேர்த்தான்.\nAari: அதுல ஆறு பூஜ்ஜியம் இருக்கிறதுதான் கடைசி ஃபைலா?\nJohn: இல்ல. அதுக்கு மேல எண்ண முடியாம மறுபடியும் ஒண்ணுல ஆரம்பிச்சேன்.\n\n[Setup]\nSiva: “கை தட்டாதீங்க!” டெமோல மைக் அதோட சத்தத்தையே கேட்டுச்சு. இப்ப ஃபைல் பேரை நம்பாம உள்ளே பார்ப்போம்.\nSiva: இன்னொரு வழி இருக்கு. தலைப்பைப் பார்த்தா நான் எழுதினது தெரியும்.\nPriyanka: எப்படிடா? எல்லாருக்கும் ஒரே தலைப்பு தானே கொடுத்தாங்க?\nSiva: எல்லாரும் தலைப்புக்குக் கீழே கோடு போட்டிருப்பாங்க. நான் மேல போட்டேன்.\nRam: அதுக்குத்தான் ஒரு மணி நேரம் லேப்டாப்பைக் குடுக்காம வெச்சிருந்தியா?\nAari: அசைன்மென்ட் அனுப்ப இன்னும் பத்து நிமிஷம் தான் இருக்கு.\nRam: தேதி பார்த்து கடைசியாக மாத்தினதை எடு.\n\n[Conflict]\nSiva: அதுல தலைப்பு மட்டும் இருக்கு. நான் ஃபான்ட் மாத்தினேன்.\nAari: நேத்து யாருக்கு கடைசியா ஃபைலை அனுப்பினே? அவங்ககிட்ட கேட்கலாம்.\nJohn: எனக்கே மெயில் பண்ணிக்கிட்டேன். பாதுகாப்புக்கு இன்னொரு காப்பி.\nPriyanka: மெயில் திறந்து பாரு. இணைப்பு எங்க இருக்கு?\nJohn: இணைக்க மறந்துட்டேன். ஆனா தலைப்புல முக்கியம்னு போட்டிருக்கேன்.\nJohn: சைஸ் அதிகமா இருக்கிறதைப் பார்ப்போம். அதான் முழுசா இருக்கும்.\n\n[Escalation]\nPriyanka: அதுல உன் போட்டோ நாலு மெகாபைட். பதில் ஒரு வரி.\nSiva: நம்ம கேள்விக்கு யாராவது பதில் எழுதினது நிச்சயம் தானே?\nPriyanka: நான் ஆறு பக்கம் எழுதினேன். ஆரி அட்டவணை போட்டான்.\nRam: நான் வரைபடம் போட்டேன். ஜான், நீ என்ன செஞ்சே?\nJohn: எல்லாத்தையும் ஒரே ஃபைலா சேத்தேன். அதை மட்டும் தான் இப்ப தேடுறோம்.\nAari: கேள்வியில இருக்கிற ஒரு வார்த்தையைத் தேடினா என்ன?\n\n[Climax]\nRam: கிடைச்சிடுச்சு! பன்னிரண்டு பக்கம். அட்டவணையும் இருக்கு.\nPriyanka: அடுத்த தடவை அசைன்மென்ட் மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்.\nSiva: அனுப்பிட்டேன். ஆனா அந்த ஃபைலுக்கு ஏன் அந்தப் பேரு?\n\n[Resolution]\nJohn: யாரும் தெரியாம அழிச்சிடக் கூடாதுன்னு வெச்சேன்.\nRam: அதுக்காக திறந்தா இன்னொரு அசைன்மென்ட்னு பேரு வெச்சிருக்கியே!",
+  "settings": {
+    "idea": "அசைன்மென்ட்",
+    "language": "ta",
+    "number": 2,
+    "provider": "offline",
+    "ratio": "16:9",
+    "seconds": 120,
+    "style": "2.5D"
+  },
+  "summary": "ஃபைனல் ஃபைல் எது? இங்க பதினொரு ஃபைனல் இருக்கு! அதுல தலைப்பு மட்டும் இருக்கு. நான் ஃபான்ட் மாத்தினேன். கிடைச்சிடுச்சு! பன்னிரண்டு பக்கம். அட்டவணையும் இருக்கு.",
+  "thread": {
+    "fromEpisode": 2,
+    "owner": "priyanka",
+    "task": "Check the next group decision"
+  },
+  "timingNote": "Estimated from word counts and pauses. Frame targets are provisional until voice timing.",
+  "title": "கடைசி ஃபைல் எது?",
+  "variant": 1
+}

@@ -1,0 +1,466 @@
+{
+  "job": "4a9ef00ef7a01dd5c3f633488aeced741ee72bf5a635430e538cf23cadb7f7cc",
+  "sha256": "0c27dbd2e5df8abf35e6107c06be97d8dd74d1f2f068497bcb33454559ebfc91",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 40,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1088,
+        "coded_height": 1920,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "9:16",
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt470bg",
+        "chroma_location": "center",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 651776,
+        "duration": "42.433333",
+        "bit_rate": "2348408",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1273",
+        "nb_read_frames": "1273",
+        "extradata_size": 50,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "ICC Profile"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2036800,
+        "duration": "42.433333",
+        "bit_rate": "159144",
+        "nb_frames": "1991",
+        "nb_read_frames": "1990",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ]
+  },
+  "board": {
+    "rows": [
+      {
+        "id": "john",
+        "other": "ram",
+        "dir": 1,
+        "place": "lab",
+        "start": 0,
+        "end": 123,
+        "cut": true,
+        "action": "type",
+        "prop": "laptop",
+        "face": "smile",
+        "shot": "establish",
+        "beat": 11,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "thinking"
+      },
+      {
+        "id": "ram",
+        "other": "john",
+        "dir": -1,
+        "place": "lab",
+        "start": 123,
+        "end": 193,
+        "cut": false,
+        "action": "query",
+        "face": "confused",
+        "shot": "ots",
+        "beat": 35.19624,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "thinking"
+      },
+      {
+        "id": "siva",
+        "other": "ram",
+        "dir": 1,
+        "place": "lab",
+        "start": 193,
+        "end": 255,
+        "cut": false,
+        "action": "query",
+        "face": "confused",
+        "shot": "medium",
+        "beat": 20.433770000000003,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "thinking"
+      },
+      {
+        "id": "priyanka",
+        "other": "siva",
+        "dir": -1,
+        "place": "lab",
+        "start": 255,
+        "end": 382,
+        "cut": false,
+        "action": "phone",
+        "prop": "phone",
+        "face": "surprise",
+        "shot": "wide",
+        "beat": 12,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "surprise"
+      },
+      {
+        "id": "aari",
+        "other": "john",
+        "dir": 1,
+        "place": "campus",
+        "start": 382,
+        "end": 485,
+        "cut": true,
+        "action": "run",
+        "face": "angry",
+        "shot": "tracking",
+        "beat": 11,
+        "steps": 6,
+        "period": 0.26,
+        "sit": 0,
+        "from": 0,
+        "listenerSit": 0,
+        "reaction": "thinking"
+      },
+      {
+        "id": "john",
+        "other": "aari",
+        "dir": -1,
+        "place": "campus",
+        "start": 485,
+        "end": 612,
+        "cut": false,
+        "action": "walk",
+        "face": "smile",
+        "shot": "tracking",
+        "beat": 25.19876,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 0,
+        "from": 0,
+        "listenerSit": 0,
+        "reaction": "thinking"
+      },
+      {
+        "id": "ram",
+        "other": "john",
+        "dir": 1,
+        "place": "campus",
+        "start": 612,
+        "end": 714,
+        "cut": false,
+        "action": "phone",
+        "prop": "phone",
+        "face": "surprise",
+        "shot": "medium",
+        "beat": 38.85873,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 0,
+        "from": 0,
+        "listenerSit": 0,
+        "reaction": "surprise"
+      },
+      {
+        "id": "siva",
+        "other": "ram",
+        "dir": 1,
+        "place": "canteen",
+        "start": 714,
+        "end": 776,
+        "cut": true,
+        "action": "give",
+        "prop": "cup",
+        "face": "smile",
+        "shot": "establish",
+        "beat": 11,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "thinking"
+      },
+      {
+        "id": "ram",
+        "other": "siva",
+        "dir": -1,
+        "place": "canteen",
+        "start": 776,
+        "end": 889,
+        "cut": false,
+        "action": "drink",
+        "prop": "cup",
+        "face": "smile",
+        "shot": "medium",
+        "beat": 12,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "thinking"
+      },
+      {
+        "id": "priyanka",
+        "other": "ram",
+        "dir": 1,
+        "place": "canteen",
+        "start": 889,
+        "end": 999,
+        "cut": false,
+        "action": "shock",
+        "face": "surprise",
+        "shot": "reaction",
+        "beat": 81.75,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "surprise"
+      },
+      {
+        "id": "aari",
+        "other": "priyanka",
+        "dir": -1,
+        "place": "canteen",
+        "start": 999,
+        "end": 1074,
+        "cut": false,
+        "action": "point",
+        "face": "skeptical",
+        "shot": "medium",
+        "beat": 45.66876,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "thinking"
+      },
+      {
+        "id": "john",
+        "other": "aari",
+        "dir": 1,
+        "place": "canteen",
+        "start": 1074,
+        "end": 1177,
+        "cut": false,
+        "action": "shy",
+        "face": "embarrassed",
+        "shot": "close",
+        "beat": 56.46626,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "sarcastic"
+      },
+      {
+        "id": "siva",
+        "other": "john",
+        "dir": 1,
+        "place": "canteen",
+        "start": 1177,
+        "end": 1273,
+        "cut": false,
+        "action": "laugh",
+        "face": "grin",
+        "shot": "close",
+        "beat": 37.955,
+        "steps": 4,
+        "period": 0.43,
+        "sit": 1,
+        "from": 1,
+        "listenerSit": 1,
+        "reaction": "laughter"
+      }
+    ],
+    "effects": [
+      [
+        16,
+        "key"
+      ],
+      [
+        20,
+        "key"
+      ],
+      [
+        24,
+        "key"
+      ],
+      [
+        28,
+        "key"
+      ],
+      [
+        32,
+        "key"
+      ],
+      [
+        36,
+        "key"
+      ],
+      [
+        271,
+        "ring"
+      ],
+      [
+        393.8,
+        "foot"
+      ],
+      [
+        401.6,
+        "foot"
+      ],
+      [
+        409.4,
+        "foot"
+      ],
+      [
+        417.2,
+        "foot"
+      ],
+      [
+        425,
+        "foot"
+      ],
+      [
+        432.8,
+        "foot"
+      ],
+      [
+        501.9,
+        "foot"
+      ],
+      [
+        514.8,
+        "foot"
+      ],
+      [
+        527.7,
+        "foot"
+      ],
+      [
+        540.6,
+        "foot"
+      ],
+      [
+        654.85873,
+        "ring"
+      ],
+      [
+        729,
+        "clink"
+      ]
+    ]
+  }
+}

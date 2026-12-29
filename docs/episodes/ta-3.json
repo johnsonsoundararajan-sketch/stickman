@@ -1,0 +1,1918 @@
+{
+  "cast": {
+    "characters": [
+      {
+        "design_version": 1,
+        "id": "john",
+        "personality": "Overconfident fixer; recovers sheepishly"
+      },
+      {
+        "design_version": 1,
+        "id": "ram",
+        "personality": "Practical skeptic with a dry delivery"
+      },
+      {
+        "design_version": 1,
+        "id": "siva",
+        "personality": "Distracted opportunist with delayed reactions"
+      },
+      {
+        "design_version": 1,
+        "id": "priyanka",
+        "personality": "Observant wit who notices contradictions"
+      },
+      {
+        "design_version": 1,
+        "id": "aari",
+        "personality": "Experimenter who tests unusual solutions"
+      }
+    ],
+    "relationships": [
+      {
+        "a": "john",
+        "b": "ram",
+        "relation": "Ram checks John’s claims"
+      },
+      {
+        "a": "john",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "aari",
+        "relation": "Aari tests John’s inventions"
+      },
+      {
+        "a": "ram",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "siva",
+        "b": "priyanka",
+        "relation": "Priyanka spots Siva’s shortcuts"
+      },
+      {
+        "a": "siva",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "priyanka",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      }
+    ]
+  },
+  "ending": "அடுத்த கேள்விக்கு யாருக்கு பதில் தெரியும்னு இப்பவே கேக்கலாமா?",
+  "estimatedPaceFactor": 1.057,
+  "estimatedSeconds": 180.0,
+  "groups": [
+    [
+      [
+        "priyanka",
+        "ஜான், உன்கிட்ட ஒரு குறையாவது இருக்கா?"
+      ],
+      [
+        "john",
+        "இவ்வளவு பேருக்கு முன்னாடி என்னைப் பாராட்டாதே."
+      ],
+      [
+        "siva",
+        "நிஜ இன்டர்வியூ மாதிரியே இருக்கணும்னு சொன்னியே. உள்ளே வரும்போது என்ன சொன்னே?"
+      ],
+      [
+        "john",
+        "உள்ளே வரலாமான்னு கேட்டேன். அது தானே மரியாதை?"
+      ],
+      [
+        "ram",
+        "நீ கேட்டது சரி. ஆனா எங்க பதிலுக்குக் காத்திருக்கவே இல்லையே."
+      ],
+      [
+        "john",
+        "நீங்க வேண்டாம்னு சொல்லிட்டா அப்புறம் எப்படி பயிற்சி எடுக்கிறது?"
+      ]
+    ],
+    [
+      [
+        "priyanka",
+        "“கடைசி ஃபைல் எது?” போன முறை பதினொரு ஃபைல். ஜான், இதுலயும் பதினொரு ரெஸ்யூமே இருக்காதே?"
+      ],
+      [
+        "priyanka",
+        "இது வேலைக்கான மாதிரி இன்டர்வியூ. ஒரு குறையைச் சொல்லு, ஜான்."
+      ],
+      [
+        "john",
+        "எல்லா வேலையையும் நானே செய்யணும்னு நினைப்பேன்."
+      ],
+      [
+        "priyanka",
+        "நான் கேள்வி கேக்குறேன். ராம் நேரம் பாரு. சிவா, நீ குறுக்க பேசாதே."
+      ],
+      [
+        "siva",
+        "அப்ப நான் எதுக்கு இங்க உட்கார்ந்திருக்கேன்?"
+      ],
+      [
+        "aari",
+        "நீ தான் கம்பெனி ஓனர். முடிவுல நீ தான் சம்பளம் பேசணும்."
+      ],
+      [
+        "siva",
+        "அப்படியா? அப்போ ஆரம்பத்துலயே சொல்லிடுறேன். சம்பளம் கிடையாது."
+      ],
+      [
+        "ram",
+        "சரி ஜான், உன்னைப் பத்தி ஒரு நிமிஷம் சொல்லு. நேரம் இப்ப ஆரம்பம்."
+      ],
+      [
+        "john",
+        "சின்ன வயசுல இருந்தே எனக்குப் பேசுறதுன்னா ரொம்பப் பிடிக்கும்."
+      ],
+      [
+        "priyanka",
+        "அது எங்களுக்குத் தெரியும். வேலைக்கு உதவுற மாதிரி ஏதாவது சொல்லு."
+      ],
+      [
+        "john",
+        "கூட்டத்துல யாரும் பேசலைன்னா அந்த அமைதியை நான் பார்த்துக்குவேன்."
+      ]
+    ],
+    [
+      [
+        "ram",
+        "உன் ரெஸ்யூமே கூட நேத்து நான் தான் எழுதினேன்."
+      ],
+      [
+        "siva",
+        "நீ தனியா செஞ்ச ஒரு வேலை சொல்லு. நாங்க உதவுறோம்."
+      ],
+      [
+        "aari",
+        "உன் ரெஸ்யூமேல குழுவை வழிநடத்தினேன்னு இருக்கே. ஒரு உதாரணம் சொல்லு."
+      ],
+      [
+        "john",
+        "போன வாரம் எல்லாரையும் சரியான நேரத்துக்கு லேபுக்குக் கூட்டிட்டு வந்தேன்."
+      ],
+      [
+        "siva",
+        "ஒன்பது மணி கிளாஸுக்கு எட்டு மணின்னு பொய் சொன்னே."
+      ],
+      [
+        "john",
+        "முடிவைப் பாருங்க. எட்டு அம்பத்தொன்பதுக்கு எல்லாரும் வந்தீங்களா இல்லையா?"
+      ],
+      [
+        "ram",
+        "உன் ரெஸ்யூமேல மூணு மொழி தெரியும்னு போட்டிருக்கே. மூணாவது எது?"
+      ],
+      [
+        "john",
+        "தமிழ், இங்கிலீஷ், பைதான். அதுல என்ன தப்பு?"
+      ],
+      [
+        "priyanka",
+        "நாங்க கேக்குறது வாடிக்கையாளர்கிட்ட பேசுற மொழி."
+      ],
+      [
+        "john",
+        "பைதான் தெரியாத வாடிக்கையாளரா இருந்தா முதல் ரெண்டுல பேசுவேன்."
+      ]
+    ],
+    [
+      [
+        "aari",
+        "“கை தட்டாதீங்க!” டெமோல தானே பேசிக்கிட்டிருந்த மெஷினை நிறுத்தினியே. பதில் சொல்லிட்டு நீயும் கொஞ்சம் நிறுத்தேன்!"
+      ],
+      [
+        "john",
+        "சரி, உதவி கேக்காம ஆரம்பிப்பேன். பாதியில மாட்டிப்பேன்."
+      ],
+      [
+        "aari",
+        "இந்த முறை பதில் தெரியாதுன்னு நேர்மையா சொல்லிப் பாரு."
+      ],
+      [
+        "priyanka",
+        "சரி ஜான், இன்னும் அஞ்சு வருஷத்துல எங்க இருப்பே?"
+      ],
+      [
+        "john",
+        "தெரியாது. இதுக்கு எத்தனை மார்க்?"
+      ],
+      [
+        "ram",
+        "உண்மையைச் சொல்லச் சொன்னா எதிர்காலத்தையே காலியா விட்டுட்டியே!"
+      ],
+      [
+        "priyanka",
+        "ஒரு வாடிக்கையாளர் கோபமா பேசினா நீ என்ன செய்வே?"
+      ],
+      [
+        "john",
+        "முதல்ல அவங்க பேசுறதை முழுசா கேட்பேன். நடுவுல பேச மாட்டேன்."
+      ],
+      [
+        "siva",
+        "நான் இப்ப வாடிக்கையாளரா நடிக்கிறேன். நேத்து நீ என்னோட…"
+      ],
+      [
+        "john",
+        "இல்ல இல்ல! உன் சார்ஜரை நான் எடுக்கவே இல்ல!"
+      ],
+      [
+        "ram",
+        "இப்ப புரியுதா? பதில் சொல்ல அவசரப்படுறதை எப்படி மாத்தப் போறே?"
+      ],
+      [
+        "john",
+        "நீ கேட்டு முடிச்ச பிறகு சொல்றேன். இப்போ பாரு, காத்திருக்கேன்!"
+      ]
+    ],
+    [
+      [
+        "priyanka",
+        "உதவி கேக்காம தனியா செய்யற பழக்கத்துக்கு என்ன வழி?"
+      ],
+      [
+        "john",
+        "ஆரம்பிக்கிறதுக்கு முன்னாடியே யாருக்கு என்ன தெரியும்னு கேக்குறேன்."
+      ],
+      [
+        "siva",
+        "அடுத்த தடவை இன்டர்வியூ பயிற்சி மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்."
+      ],
+      [
+        "siva",
+        "ஓனரா எனக்கு ஒரு கேள்வி. சம்பளம் எவ்வளவு எதிர்பார்க்கிறே?"
+      ],
+      [
+        "john",
+        "நீ தர்றேன்னு சொன்னதை விட ரெண்டு மடங்கு போதும்."
+      ],
+      [
+        "aari",
+        "சிவா ஆரம்பத்துல சொன்ன தொகை ஞாபகம் இருக்கா?"
+      ],
+      [
+        "john",
+        "அடடா! பூஜ்ஜியத்துக்கு எத்தனை மடங்கு கேட்டாலும் பிரயோஜனம் இல்லையே!"
+      ]
+    ],
+    [
+      [
+        "ram",
+        "பரவாயில்லையே. இப்போ இயல்பா பதில் வருது."
+      ],
+      [
+        "john",
+        "அடுத்த கேள்விக்கு யாருக்கு பதில் தெரியும்னு இப்பவே கேக்கலாமா?"
+      ]
+    ]
+  ],
+  "history": [
+    {
+      "ending": "முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்.",
+      "number": 1,
+      "summary": "யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும். சிவா, இங்கே பாரு. அதோட வணக்கத்தையே மைக் திரும்பக் கேக்குது! பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற.",
+      "thread": {
+        "fromEpisode": 1,
+        "owner": "siva",
+        "task": "Check the next group decision"
+      },
+      "title": "கை தட்டாதீங்க!"
+    },
+    {
+      "ending": "அதுக்காக திறந்தா இன்னொரு அசைன்மென்ட்னு பேரு வெச்சிருக்கியே!",
+      "number": 2,
+      "summary": "ஃபைனல் ஃபைல் எது? இங்க பதினொரு ஃபைனல் இருக்கு! அதுல தலைப்பு மட்டும் இருக்கு. நான் ஃபான்ட் மாத்தினேன். கிடைச்சிடுச்சு! பன்னிரண்டு பக்கம். அட்டவணையும் இருக்கு.",
+      "thread": {
+        "fromEpisode": 2,
+        "owner": "priyanka",
+        "task": "Check the next group decision"
+      },
+      "title": "கடைசி ஃபைல் எது?"
+    }
+  ],
+  "number": 3,
+  "owner": "siva",
+  "premise": "interview",
+  "readingSeconds": 190.2,
+  "resolved": [
+    2
+  ],
+  "rounds": [],
+  "scenes": [
+    {
+      "background": "lab-01",
+      "beat": "Hook",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 632,
+      "id": "s01",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "ஜான், உன்கிட்ட ஒரு குறையாவது இருக்கா?",
+          "endFrame": 88,
+          "estimatedSeconds": 2.94,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b001",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 0
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "reaction",
+          "dialogue": "இவ்வளவு பேருக்கு முன்னாடி என்னைப் பாராட்டாதே.",
+          "endFrame": 172,
+          "estimatedSeconds": 2.8,
+          "expression": "surprise",
+          "gesture": "open palm",
+          "id": "b002",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 88
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "நிஜ இன்டர்வியூ மாதிரியே இருக்கணும்னு சொன்னியே. உள்ளே வரும்போது என்ன சொன்னே?",
+          "endFrame": 306,
+          "estimatedSeconds": 4.46,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b003",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 172
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "உள்ளே வரலாமான்னு கேட்டேன். அது தானே மரியாதை?",
+          "endFrame": 402,
+          "estimatedSeconds": 3.21,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b004",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 306
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "நீ கேட்டது சரி. ஆனா எங்க பதிலுக்குக் காத்திருக்கவே இல்லையே.",
+          "endFrame": 523,
+          "estimatedSeconds": 4.04,
+          "expression": "surprise",
+          "gesture": "both palms",
+          "id": "b005",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 402
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "நீங்க வேண்டாம்னு சொல்லிட்டா அப்புறம் எப்படி பயிற்சி எடுக்கிறது?",
+          "endFrame": 632,
+          "estimatedSeconds": 3.63,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b006",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 523
+        }
+      ],
+      "startFrame": 0
+    },
+    {
+      "background": "lab-01",
+      "beat": "Setup",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1970,
+      "id": "s02",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "“கடைசி ஃபைல் எது?” போன முறை பதினொரு ஃபைல். ஜான், இதுலயும் பதினொரு ரெஸ்யூமே இருக்காதே?",
+          "endFrame": 807,
+          "estimatedSeconds": 5.84,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b007",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 632
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "இது வேலைக்கான மாதிரி இன்டர்வியூ. ஒரு குறையைச் சொல்லு, ஜான்.",
+          "endFrame": 933,
+          "estimatedSeconds": 4.18,
+          "expression": "neutral",
+          "gesture": "rest",
+          "id": "b008",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 807
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "எல்லா வேலையையும் நானே செய்யணும்னு நினைப்பேன்.",
+          "endFrame": 1017,
+          "estimatedSeconds": 2.8,
+          "expression": "neutral",
+          "gesture": "open palm",
+          "id": "b009",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 933
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "நான் கேள்வி கேக்குறேன். ராம் நேரம் பாரு. சிவா, நீ குறுக்க பேசாதே.",
+          "endFrame": 1167,
+          "estimatedSeconds": 5.01,
+          "expression": "neutral",
+          "gesture": "rest",
+          "id": "b010",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 1017
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "அப்ப நான் எதுக்கு இங்க உட்கார்ந்திருக்கேன்?",
+          "endFrame": 1251,
+          "estimatedSeconds": 2.8,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b011",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1167
+        },
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "நீ தான் கம்பெனி ஓனர். முடிவுல நீ தான் சம்பளம் பேசணும்.",
+          "endFrame": 1384,
+          "estimatedSeconds": 4.46,
+          "expression": "neutral",
+          "gesture": "index",
+          "id": "b012",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 1251
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "அப்படியா? அப்போ ஆரம்பத்துலயே சொல்லிடுறேன். சம்பளம் கிடையாது.",
+          "endFrame": 1481,
+          "estimatedSeconds": 3.21,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b013",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1384
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "சரி ஜான், உன்னைப் பத்தி ஒரு நிமிஷம் சொல்லு. நேரம் இப்ப ஆரம்பம்.",
+          "endFrame": 1631,
+          "estimatedSeconds": 5.01,
+          "expression": "neutral",
+          "gesture": "both palms",
+          "id": "b014",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1481
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "சின்ன வயசுல இருந்தே எனக்குப் பேசுறதுன்னா ரொம்பப் பிடிக்கும்.",
+          "endFrame": 1740,
+          "estimatedSeconds": 3.63,
+          "expression": "neutral",
+          "gesture": "open palm",
+          "id": "b015",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 1631
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "அது எங்களுக்குத் தெரியும். வேலைக்கு உதவுற மாதிரி ஏதாவது சொல்லு.",
+          "endFrame": 1861,
+          "estimatedSeconds": 4.04,
+          "expression": "neutral",
+          "gesture": "rest",
+          "id": "b016",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 1740
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "கூட்டத்துல யாரும் பேசலைன்னா அந்த அமைதியை நான் பார்த்துக்குவேன்.",
+          "endFrame": 1970,
+          "estimatedSeconds": 3.63,
+          "expression": "neutral",
+          "gesture": "open palm",
+          "id": "b017",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 1861
+        }
+      ],
+      "startFrame": 632
+    },
+    {
+      "background": "lab-01",
+      "beat": "Conflict",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 3078,
+      "id": "s03",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "உன் ரெஸ்யூமே கூட நேத்து நான் தான் எழுதினேன்.",
+          "endFrame": 2079,
+          "estimatedSeconds": 3.63,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b018",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1970
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "நீ தனியா செஞ்ச ஒரு வேலை சொல்லு. நாங்க உதவுறோம்.",
+          "endFrame": 2200,
+          "estimatedSeconds": 4.04,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b019",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 2079
+        },
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "உன் ரெஸ்யூமேல குழுவை வழிநடத்தினேன்னு இருக்கே. ஒரு உதாரணம் சொல்லு.",
+          "endFrame": 2321,
+          "estimatedSeconds": 4.04,
+          "expression": "confused",
+          "gesture": "index",
+          "id": "b020",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 2200
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "போன வாரம் எல்லாரையும் சரியான நேரத்துக்கு லேபுக்குக் கூட்டிட்டு வந்தேன்.",
+          "endFrame": 2442,
+          "estimatedSeconds": 4.04,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b021",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2321
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "ஒன்பது மணி கிளாஸுக்கு எட்டு மணின்னு பொய் சொன்னே.",
+          "endFrame": 2551,
+          "estimatedSeconds": 3.63,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b022",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 2442
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "முடிவைப் பாருங்க. எட்டு அம்பத்தொன்பதுக்கு எல்லாரும் வந்தீங்களா இல்லையா?",
+          "endFrame": 2660,
+          "estimatedSeconds": 3.63,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b023",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2551
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "உன் ரெஸ்யூமேல மூணு மொழி தெரியும்னு போட்டிருக்கே. மூணாவது எது?",
+          "endFrame": 2781,
+          "estimatedSeconds": 4.04,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b024",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 2660
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "தமிழ், இங்கிலீஷ், பைதான். அதுல என்ன தப்பு?",
+          "endFrame": 2886,
+          "estimatedSeconds": 3.49,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b025",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2781
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "நாங்க கேக்குறது வாடிக்கையாளர்கிட்ட பேசுற மொழி.",
+          "endFrame": 2970,
+          "estimatedSeconds": 2.8,
+          "expression": "confused",
+          "gesture": "rest",
+          "id": "b026",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 2886
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "பைதான் தெரியாத வாடிக்கையாளரா இருந்தா முதல் ரெண்டுல பேசுவேன்.",
+          "endFrame": 3078,
+          "estimatedSeconds": 3.63,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b027",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 2970
+        }
+      ],
+      "startFrame": 1970
+    },
+    {
+      "background": "lab-01",
+      "beat": "Escalation",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 4434,
+      "id": "s04",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "“கை தட்டாதீங்க!” டெமோல தானே பேசிக்கிட்டிருந்த மெஷினை நிறுத்தினியே. பதில் சொல்லிட்டு நீயும் கொஞ்சம் நிறுத்தேன்!",
+          "endFrame": 3249,
+          "estimatedSeconds": 5.7,
+          "expression": "skeptical",
+          "gesture": "index",
+          "id": "b028",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 3078
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "சரி, உதவி கேக்காம ஆரம்பிப்பேன். பாதியில மாட்டிப்பேன்.",
+          "endFrame": 3350,
+          "estimatedSeconds": 3.35,
+          "expression": "skeptical",
+          "gesture": "open palm",
+          "id": "b029",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 3249
+        },
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "இந்த முறை பதில் தெரியாதுன்னு நேர்மையா சொல்லிப் பாரு.",
+          "endFrame": 3459,
+          "estimatedSeconds": 3.63,
+          "expression": "skeptical",
+          "gesture": "index",
+          "id": "b030",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 3350
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "சரி ஜான், இன்னும் அஞ்சு வருஷத்துல எங்க இருப்பே?",
+          "endFrame": 3572,
+          "estimatedSeconds": 3.77,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b031",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 3459
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "தெரியாது. இதுக்கு எத்தனை மார்க்?",
+          "endFrame": 3643,
+          "estimatedSeconds": 2.38,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b032",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 3572
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "உண்மையைச் சொல்லச் சொன்னா எதிர்காலத்தையே காலியா விட்டுட்டியே!",
+          "endFrame": 3739,
+          "estimatedSeconds": 3.21,
+          "expression": "skeptical",
+          "gesture": "both palms",
+          "id": "b033",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 3643
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "ஒரு வாடிக்கையாளர் கோபமா பேசினா நீ என்ன செய்வே?",
+          "endFrame": 3848,
+          "estimatedSeconds": 3.63,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b034",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 3739
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "முதல்ல அவங்க பேசுறதை முழுசா கேட்பேன். நடுவுல பேச மாட்டேன்.",
+          "endFrame": 3969,
+          "estimatedSeconds": 4.04,
+          "expression": "skeptical",
+          "gesture": "open palm",
+          "id": "b035",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 3848
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "நான் இப்ப வாடிக்கையாளரா நடிக்கிறேன். நேத்து நீ என்னோட…",
+          "endFrame": 4078,
+          "estimatedSeconds": 3.63,
+          "expression": "skeptical",
+          "gesture": "right hand",
+          "id": "b036",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 3969
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "இல்ல இல்ல! உன் சார்ஜரை நான் எடுக்கவே இல்ல!",
+          "endFrame": 4187,
+          "estimatedSeconds": 3.63,
+          "expression": "skeptical",
+          "gesture": "open palm",
+          "id": "b037",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 4078
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "இப்ப புரியுதா? பதில் சொல்ல அவசரப்படுறதை எப்படி மாத்தப் போறே?",
+          "endFrame": 4308,
+          "estimatedSeconds": 4.04,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b038",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 4187
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "நீ கேட்டு முடிச்ச பிறகு சொல்றேன். இப்போ பாரு, காத்திருக்கேன்!",
+          "endFrame": 4434,
+          "estimatedSeconds": 4.18,
+          "expression": "skeptical",
+          "gesture": "open palm",
+          "id": "b039",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 4308
+        }
+      ],
+      "startFrame": 3078
+    },
+    {
+      "background": "lab-01",
+      "beat": "Climax",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 5207,
+      "id": "s05",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "உதவி கேக்காம தனியா செய்யற பழக்கத்துக்கு என்ன வழி?",
+          "endFrame": 4542,
+          "estimatedSeconds": 3.63,
+          "expression": "skeptical",
+          "gesture": "both palms",
+          "id": "b040",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 4434
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "ஆரம்பிக்கிறதுக்கு முன்னாடியே யாருக்கு என்ன தெரியும்னு கேக்குறேன்.",
+          "endFrame": 4639,
+          "estimatedSeconds": 3.21,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b041",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 4542
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "அடுத்த தடவை இன்டர்வியூ பயிற்சி மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்.",
+          "endFrame": 4785,
+          "estimatedSeconds": 4.87,
+          "expression": "smirk",
+          "gesture": "right hand",
+          "id": "b042",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 4639
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "ஓனரா எனக்கு ஒரு கேள்வி. சம்பளம் எவ்வளவு எதிர்பார்க்கிறே?",
+          "endFrame": 4894,
+          "estimatedSeconds": 3.63,
+          "expression": "skeptical",
+          "gesture": "right hand",
+          "id": "b043",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 4785
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "நீ தர்றேன்னு சொன்னதை விட ரெண்டு மடங்கு போதும்.",
+          "endFrame": 5002,
+          "estimatedSeconds": 3.63,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b044",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 4894
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "சிவா ஆரம்பத்துல சொன்ன தொகை ஞாபகம் இருக்கா?",
+          "endFrame": 5099,
+          "estimatedSeconds": 3.21,
+          "expression": "skeptical",
+          "gesture": "right hand",
+          "id": "b045",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 5002
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "அடடா! பூஜ்ஜியத்துக்கு எத்தனை மடங்கு கேட்டாலும் பிரயோஜனம் இல்லையே!",
+          "endFrame": 5207,
+          "estimatedSeconds": 3.63,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b046",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 5099
+        }
+      ],
+      "startFrame": 4434
+    },
+    {
+      "background": "lab-01",
+      "beat": "Resolution",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 5400,
+      "id": "s06",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "embarrass",
+          "camera": "question",
+          "dialogue": "பரவாயில்லையே. இப்போ இயல்பா பதில் வருது.",
+          "endFrame": 5291,
+          "estimatedSeconds": 2.8,
+          "expression": "smile",
+          "gesture": "hand to head",
+          "id": "b047",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 5207
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "அடுத்த கேள்விக்கு யாருக்கு பதில் தெரியும்னு இப்பவே கேக்கலாமா?",
+          "endFrame": 5400,
+          "estimatedSeconds": 3.63,
+          "expression": "skeptical",
+          "gesture": "right hand",
+          "id": "b048",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 5291
+        }
+      ],
+      "startFrame": 5207
+    }
+  ],
+  "schemaVersion": 1,
+  "script": "[Hook]\nPriyanka: ஜான், உன்கிட்ட ஒரு குறையாவது இருக்கா?\nJohn: இவ்வளவு பேருக்கு முன்னாடி என்னைப் பாராட்டாதே.\nSiva: நிஜ இன்டர்வியூ மாதிரியே இருக்கணும்னு சொன்னியே. உள்ளே வரும்போது என்ன சொன்னே?\nJohn: உள்ளே வரலாமான்னு கேட்டேன். அது தானே மரியாதை?\nRam: நீ கேட்டது சரி. ஆனா எங்க பதிலுக்குக் காத்திருக்கவே இல்லையே.\nJohn: நீங்க வேண்டாம்னு சொல்லிட்டா அப்புறம் எப்படி பயிற்சி எடுக்கிறது?\n\n[Setup]\nPriyanka: “கடைசி ஃபைல் எது?” போன முறை பதினொரு ஃபைல். ஜான், இதுலயும் பதினொரு ரெஸ்யூமே இருக்காதே?\nPriyanka: இது வேலைக்கான மாதிரி இன்டர்வியூ. ஒரு குறையைச் சொல்லு, ஜான்.\nJohn: எல்லா வேலையையும் நானே செய்யணும்னு நினைப்பேன்.\nPriyanka: நான் கேள்வி கேக்குறேன். ராம் நேரம் பாரு. சிவா, நீ குறுக்க பேசாதே.\nSiva: அப்ப நான் எதுக்கு இங்க உட்கார்ந்திருக்கேன்?\nAari: நீ தான் கம்பெனி ஓனர். முடிவுல நீ தான் சம்பளம் பேசணும்.\nSiva: அப்படியா? அப்போ ஆரம்பத்துலயே சொல்லிடுறேன். சம்பளம் கிடையாது.\nRam: சரி ஜான், உன்னைப் பத்தி ஒரு நிமிஷம் சொல்லு. நேரம் இப்ப ஆரம்பம்.\nJohn: சின்ன வயசுல இருந்தே எனக்குப் பேசுறதுன்னா ரொம்பப் பிடிக்கும்.\nPriyanka: அது எங்களுக்குத் தெரியும். வேலைக்கு உதவுற மாதிரி ஏதாவது சொல்லு.\nJohn: கூட்டத்துல யாரும் பேசலைன்னா அந்த அமைதியை நான் பார்த்துக்குவேன்.\n\n[Conflict]\nRam: உன் ரெஸ்யூமே கூட நேத்து நான் தான் எழுதினேன்.\nSiva: நீ தனியா செஞ்ச ஒரு வேலை சொல்லு. நாங்க உதவுறோம்.\nAari: உன் ரெஸ்யூமேல குழுவை வழிநடத்தினேன்னு இருக்கே. ஒரு உதாரணம் சொல்லு.\nJohn: போன வாரம் எல்லாரையும் சரியான நேரத்துக்கு லேபுக்குக் கூட்டிட்டு வந்தேன்.\nSiva: ஒன்பது மணி கிளாஸுக்கு எட்டு மணின்னு பொய் சொன்னே.\nJohn: முடிவைப் பாருங்க. எட்டு அம்பத்தொன்பதுக்கு எல்லாரும் வந்தீங்களா இல்லையா?\nRam: உன் ரெஸ்யூமேல மூணு மொழி தெரியும்னு போட்டிருக்கே. மூணாவது எது?\nJohn: தமிழ், இங்கிலீஷ், பைதான். அதுல என்ன தப்பு?\nPriyanka: நாங்க கேக்குறது வாடிக்கையாளர்கிட்ட பேசுற மொழி.\nJohn: பைதான் தெரியாத வாடிக்கையாளரா இருந்தா முதல் ரெண்டுல பேசுவேன்.\n\n[Escalation]\nAari: “கை தட்டாதீங்க!” டெமோல தானே பேசிக்கிட்டிருந்த மெஷினை நிறுத்தினியே. பதில் சொல்லிட்டு நீயும் கொஞ்சம் நிறுத்தேன்!\nJohn: சரி, உதவி கேக்காம ஆரம்பிப்பேன். பாதியில மாட்டிப்பேன்.\nAari: இந்த முறை பதில் தெரியாதுன்னு நேர்மையா சொல்லிப் பாரு.\nPriyanka: சரி ஜான், இன்னும் அஞ்சு வருஷத்துல எங்க இருப்பே?\nJohn: தெரியாது. இதுக்கு எத்தனை மார்க்?\nRam: உண்மையைச் சொல்லச் சொன்னா எதிர்காலத்தையே காலியா விட்டுட்டியே!\nPriyanka: ஒரு வாடிக்கையாளர் கோபமா பேசினா நீ என்ன செய்வே?\nJohn: முதல்ல அவங்க பேசுறதை முழுசா கேட்பேன். நடுவுல பேச மாட்டேன்.\nSiva: நான் இப்ப வாடிக்கையாளரா நடிக்கிறேன். நேத்து நீ என்னோட…\nJohn: இல்ல இல்ல! உன் சார்ஜரை நான் எடுக்கவே இல்ல!\nRam: இப்ப புரியுதா? பதில் சொல்ல அவசரப்படுறதை எப்படி மாத்தப் போறே?\nJohn: நீ கேட்டு முடிச்ச பிறகு சொல்றேன். இப்போ பாரு, காத்திருக்கேன்!\n\n[Climax]\nPriyanka: உதவி கேக்காம தனியா செய்யற பழக்கத்துக்கு என்ன வழி?\nJohn: ஆரம்பிக்கிறதுக்கு முன்னாடியே யாருக்கு என்ன தெரியும்னு கேக்குறேன்.\nSiva: அடுத்த தடவை இன்டர்வியூ பயிற்சி மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்.\nSiva: ஓனரா எனக்கு ஒரு கேள்வி. சம்பளம் எவ்வளவு எதிர்பார்க்கிறே?\nJohn: நீ தர்றேன்னு சொன்னதை விட ரெண்டு மடங்கு போதும்.\nAari: சிவா ஆரம்பத்துல சொன்ன தொகை ஞாபகம் இருக்கா?\nJohn: அடடா! பூஜ்ஜியத்துக்கு எத்தனை மடங்கு கேட்டாலும் பிரயோஜனம் இல்லையே!\n\n[Resolution]\nRam: பரவாயில்லையே. இப்போ இயல்பா பதில் வருது.\nJohn: அடுத்த கேள்விக்கு யாருக்கு பதில் தெரியும்னு இப்பவே கேக்கலாமா?",
+  "settings": {
+    "idea": "இன்டர்வியூ",
+    "language": "ta",
+    "number": 3,
+    "provider": "offline",
+    "ratio": "9:16",
+    "seconds": 180,
+    "style": "2D"
+  },
+  "summary": "ஜான், உன்கிட்ட ஒரு குறையாவது இருக்கா? உன் ரெஸ்யூமே கூட நேத்து நான் தான் எழுதினேன். உதவி கேக்காம தனியா செய்யற பழக்கத்துக்கு என்ன வழி?",
+  "thread": {
+    "fromEpisode": 3,
+    "owner": "siva",
+    "task": "Check the next group decision"
+  },
+  "timingNote": "Estimated from word counts and pauses. Frame targets are provisional until voice timing.",
+  "title": "ஒரு பலவீனம்",
+  "variant": 0
+}

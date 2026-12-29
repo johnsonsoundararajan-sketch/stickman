@@ -1,0 +1,873 @@
+{
+  "cast": {
+    "characters": [
+      {
+        "design_version": 1,
+        "id": "john",
+        "personality": "Overconfident fixer; recovers sheepishly"
+      },
+      {
+        "design_version": 1,
+        "id": "ram",
+        "personality": "Practical skeptic with a dry delivery"
+      },
+      {
+        "design_version": 1,
+        "id": "siva",
+        "personality": "Distracted opportunist with delayed reactions"
+      },
+      {
+        "design_version": 1,
+        "id": "priyanka",
+        "personality": "Observant wit who notices contradictions"
+      },
+      {
+        "design_version": 1,
+        "id": "aari",
+        "personality": "Experimenter who tests unusual solutions"
+      }
+    ],
+    "relationships": [
+      {
+        "a": "john",
+        "b": "ram",
+        "relation": "Ram checks John’s claims"
+      },
+      {
+        "a": "john",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "aari",
+        "relation": "Aari tests John’s inventions"
+      },
+      {
+        "a": "ram",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "siva",
+        "b": "priyanka",
+        "relation": "Priyanka spots Siva’s shortcuts"
+      },
+      {
+        "a": "siva",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "priyanka",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      }
+    ]
+  },
+  "ending": "For once we need you in the middle just to keep you with us!",
+  "estimatedPaceFactor": 1.1,
+  "estimatedSeconds": 62.9,
+  "groups": [
+    [
+      [
+        "siva",
+        "I got window seats for all five of us!"
+      ],
+      [
+        "ram",
+        "We're still sitting together, right?"
+      ],
+      [
+        "aari",
+        "Hold on. Who already signed off on this?"
+      ]
+    ],
+    [
+      [
+        "john",
+        "Siva's in charge of our college trip tickets this time."
+      ],
+      [
+        "aari",
+        "Let's see the seat numbers on the laptop. Which one's mine?"
+      ]
+    ],
+    [
+      [
+        "priyanka",
+        "We all have the same number. How?"
+      ],
+      [
+        "siva",
+        "I searched separately and picked the first seat for everyone."
+      ],
+      [
+        "aari",
+        "At least we're going to the same place. When do we arrive?"
+      ],
+      [
+        "siva",
+        "One in the morning. Another at noon. I get there in the evening."
+      ],
+      [
+        "ram",
+        "What does the first person do till then?"
+      ],
+      [
+        "john",
+        "Organise a reception for the last arrival."
+      ]
+    ],
+    [
+      [
+        "ram",
+        "Why does each of us have a different departure time?"
+      ],
+      [
+        "john",
+        "Five vehicles for five friends? Is this a parade?"
+      ]
+    ],
+    [
+      [
+        "aari",
+        "We haven't paid yet. I put everyone on one trip."
+      ],
+      [
+        "priyanka",
+        "We're sitting together. Only two windows, though."
+      ],
+      [
+        "john",
+        "Show me first next time. Don’t leave it as late as the ticket booking."
+      ]
+    ],
+    [
+      [
+        "siva",
+        "That's fine. Give me the middle seat."
+      ],
+      [
+        "ram",
+        "For once we need you in the middle just to keep you with us!"
+      ]
+    ]
+  ],
+  "history": [],
+  "number": 1,
+  "owner": "john",
+  "premise": "travel",
+  "readingSeconds": 69.1,
+  "resolved": [],
+  "rounds": [],
+  "scenes": [
+    {
+      "background": "lab-01",
+      "beat": "Hook",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 248,
+      "id": "s01",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "recoil",
+          "camera": "question",
+          "dialogue": "I got window seats for all five of us!",
+          "endFrame": 95,
+          "estimatedSeconds": 3.33,
+          "expression": "surprise",
+          "gesture": "raised hands",
+          "id": "b001",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 0
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "We're still sitting together, right?",
+          "endFrame": 161,
+          "estimatedSeconds": 2.29,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b002",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 95
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "Hold on. Who already signed off on this?",
+          "endFrame": 248,
+          "estimatedSeconds": 3.04,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b003",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 161
+        }
+      ],
+      "startFrame": 0
+    },
+    {
+      "background": "lab-01",
+      "beat": "Setup",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 464,
+      "id": "s02",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "Siva's in charge of our college trip tickets this time.",
+          "endFrame": 352,
+          "estimatedSeconds": 3.62,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b004",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 248
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "Let's see the seat numbers on the laptop. Which one's mine?",
+          "endFrame": 464,
+          "estimatedSeconds": 3.92,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b005",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 352
+        }
+      ],
+      "startFrame": 248
+    },
+    {
+      "background": "lab-01",
+      "beat": "Conflict",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1061,
+      "id": "s03",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "We all have the same number. How?",
+          "endFrame": 543,
+          "estimatedSeconds": 2.74,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b006",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 464
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "I searched separately and picked the first seat for everyone.",
+          "endFrame": 646,
+          "estimatedSeconds": 3.62,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b007",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "aari"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 543
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "At least we're going to the same place. When do we arrive?",
+          "endFrame": 767,
+          "estimatedSeconds": 4.21,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b008",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "siva": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 646
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "One in the morning. Another at noon. I get there in the evening.",
+          "endFrame": 896,
+          "estimatedSeconds": 4.5,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b009",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 767
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "What does the first person do till then?",
+          "endFrame": 983,
+          "estimatedSeconds": 3.04,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b010",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 896
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "Organise a reception for the last arrival.",
+          "endFrame": 1061,
+          "estimatedSeconds": 2.74,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b011",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 983
+        }
+      ],
+      "startFrame": 464
+    },
+    {
+      "background": "lab-01",
+      "beat": "Escalation",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1260,
+      "id": "s04",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "Why does each of us have a different departure time?",
+          "endFrame": 1165,
+          "estimatedSeconds": 3.62,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b012",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1061
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "reaction",
+          "dialogue": "Five vehicles for five friends? Is this a parade?",
+          "endFrame": 1260,
+          "estimatedSeconds": 3.33,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b013",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 1165
+        }
+      ],
+      "startFrame": 1061
+    },
+    {
+      "background": "lab-01",
+      "beat": "Climax",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1584,
+      "id": "s05",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "We haven't paid yet. I put everyone on one trip.",
+          "endFrame": 1364,
+          "estimatedSeconds": 3.62,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b014",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 1260
+        },
+        {
+          "angle": "eye level",
+          "body": "listen",
+          "camera": "pair",
+          "dialogue": "We're sitting together. Only two windows, though.",
+          "endFrame": 1447,
+          "estimatedSeconds": 2.88,
+          "expression": "smirk",
+          "gesture": "rest",
+          "id": "b015",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 1364
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "Show me first next time. Don’t leave it as late as the ticket booking.",
+          "endFrame": 1584,
+          "estimatedSeconds": 4.8,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b016",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 1447
+        }
+      ],
+      "startFrame": 1260
+    },
+    {
+      "background": "lab-01",
+      "beat": "Resolution",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1800,
+      "id": "s06",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "embarrass",
+          "camera": "question",
+          "dialogue": "That's fine. Give me the middle seat.",
+          "endFrame": 1663,
+          "estimatedSeconds": 2.74,
+          "expression": "grin",
+          "gesture": "hand to head",
+          "id": "b017",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1584
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "For once we need you in the middle just to keep you with us!",
+          "endFrame": 1800,
+          "estimatedSeconds": 4.8,
+          "expression": "smile",
+          "gesture": "both palms",
+          "id": "b018",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1663
+        }
+      ],
+      "startFrame": 1584
+    }
+  ],
+  "schemaVersion": 1,
+  "script": "[Hook]\nSiva: I got window seats for all five of us!\nRam: We're still sitting together, right?\nAari: Hold on. Who already signed off on this?\n\n[Setup]\nJohn: Siva's in charge of our college trip tickets this time.\nAari: Let's see the seat numbers on the laptop. Which one's mine?\n\n[Conflict]\nPriyanka: We all have the same number. How?\nSiva: I searched separately and picked the first seat for everyone.\nAari: At least we're going to the same place. When do we arrive?\nSiva: One in the morning. Another at noon. I get there in the evening.\nRam: What does the first person do till then?\nJohn: Organise a reception for the last arrival.\n\n[Escalation]\nRam: Why does each of us have a different departure time?\nJohn: Five vehicles for five friends? Is this a parade?\n\n[Climax]\nAari: We haven't paid yet. I put everyone on one trip.\nPriyanka: We're sitting together. Only two windows, though.\nJohn: Show me first next time. Don’t leave it as late as the ticket booking.\n\n[Resolution]\nSiva: That's fine. Give me the middle seat.\nRam: For once we need you in the middle just to keep you with us!",
+  "settings": {
+    "idea": "travel",
+    "language": "en",
+    "number": 1,
+    "provider": "offline",
+    "ratio": "9:16",
+    "seconds": 60,
+    "style": "2D"
+  },
+  "summary": "I got window seats for all five of us! We all have the same number. How? We haven't paid yet. I put everyone on one trip.",
+  "thread": {
+    "fromEpisode": 1,
+    "owner": "john",
+    "task": "Check the next group decision"
+  },
+  "timingNote": "Estimated from word counts and pauses. Frame targets are provisional until voice timing.",
+  "title": "Window seat",
+  "variant": 0
+}

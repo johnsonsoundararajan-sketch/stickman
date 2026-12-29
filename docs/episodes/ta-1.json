@@ -1,0 +1,771 @@
+{
+  "cast": {
+    "characters": [
+      {
+        "design_version": 1,
+        "id": "john",
+        "personality": "Overconfident fixer; recovers sheepishly"
+      },
+      {
+        "design_version": 1,
+        "id": "ram",
+        "personality": "Practical skeptic with a dry delivery"
+      },
+      {
+        "design_version": 1,
+        "id": "siva",
+        "personality": "Distracted opportunist with delayed reactions"
+      },
+      {
+        "design_version": 1,
+        "id": "priyanka",
+        "personality": "Observant wit who notices contradictions"
+      },
+      {
+        "design_version": 1,
+        "id": "aari",
+        "personality": "Experimenter who tests unusual solutions"
+      }
+    ],
+    "relationships": [
+      {
+        "a": "john",
+        "b": "ram",
+        "relation": "Ram checks John’s claims"
+      },
+      {
+        "a": "john",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "john",
+        "b": "aari",
+        "relation": "Aari tests John’s inventions"
+      },
+      {
+        "a": "ram",
+        "b": "siva",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "priyanka",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "ram",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "siva",
+        "b": "priyanka",
+        "relation": "Priyanka spots Siva’s shortcuts"
+      },
+      {
+        "a": "siva",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      },
+      {
+        "a": "priyanka",
+        "b": "aari",
+        "relation": "engineering friends and lab partners"
+      }
+    ]
+  },
+  "ending": "முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்.",
+  "estimatedPaceFactor": 0.997,
+  "estimatedSeconds": 60.0,
+  "groups": [
+    [
+      [
+        "john",
+        "யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும்."
+      ],
+      [
+        "ram",
+        "நீ பேசுறதை முடிக்கத்தான் கை தட்டினேன், ஜான்."
+      ]
+    ],
+    [
+      [
+        "john",
+        "ஆரி டிசைன் பண்ணது இது. சத்தம் கேட்டா வரவேற்கும்."
+      ],
+      [
+        "siva",
+        "அப்போ நம்ம லேப்ல ஏன் அரை மணி நேரமா வரவேற்குது?"
+      ],
+      [
+        "ram",
+        "இந்த வரவேற்பை எப்ப நிறுத்தப் போறோம்? வெளிய நாலு பேர் காத்திருக்காங்க."
+      ],
+      [
+        "siva",
+        "வெளிய போகும்போதும் வணக்கம்னு சொல்லுது. திரும்பி வந்துட்டாங்க."
+      ]
+    ],
+    [
+      [
+        "priyanka",
+        "சிவா, இங்கே பாரு. அதோட வணக்கத்தையே மைக் திரும்பக் கேக்குது!"
+      ],
+      [
+        "john",
+        "சரி, வணக்கத்துக்குப் பதிலா சின்ன பீப் வைக்கிறேன்."
+      ]
+    ],
+    [
+      [
+        "ram",
+        "பிரியங்கா சொன்னது சரி. இப்போ பீப்புக்குப் பதில் பீப்பு!"
+      ],
+      [
+        "siva",
+        "நான் தும்மினதும் ஏன் மூணு தடவை சொல்லுது?"
+      ]
+    ],
+    [
+      [
+        "aari",
+        "பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற."
+      ],
+      [
+        "john",
+        "ராம், இப்ப கை தட்டிப் பாரு. ஒரே வணக்கம். அடுத்து அமைதி!"
+      ],
+      [
+        "siva",
+        "அடுத்த தடவை நம்ம டெமோ மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்."
+      ]
+    ],
+    [
+      [
+        "priyanka",
+        "இந்த வசதியை நம்ம குழுக் கூட்டத்துலயும் வைக்கலாமே?"
+      ],
+      [
+        "ram",
+        "முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்."
+      ]
+    ]
+  ],
+  "history": [],
+  "number": 1,
+  "owner": "siva",
+  "premise": "project",
+  "readingSeconds": 59.8,
+  "resolved": [],
+  "rounds": [],
+  "scenes": [
+    {
+      "background": "lab-01",
+      "beat": "Hook",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 209,
+      "id": "s01",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "recoil",
+          "camera": "reaction",
+          "dialogue": "யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும்.",
+          "endFrame": 102,
+          "estimatedSeconds": 3.4,
+          "expression": "surprise",
+          "gesture": "raised hands",
+          "id": "b001",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 0
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "நீ பேசுறதை முடிக்கத்தான் கை தட்டினேன், ஜான்.",
+          "endFrame": 209,
+          "estimatedSeconds": 3.55,
+          "expression": "surprise",
+          "gesture": "both palms",
+          "id": "b002",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "ram": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 102
+        }
+      ],
+      "startFrame": 0
+    },
+    {
+      "background": "lab-01",
+      "beat": "Setup",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 696,
+      "id": "s02",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "ஆரி டிசைன் பண்ணது இது. சத்தம் கேட்டா வரவேற்கும்.",
+          "endFrame": 324,
+          "estimatedSeconds": 3.84,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b003",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 209
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "அப்போ நம்ம லேப்ல ஏன் அரை மணி நேரமா வரவேற்குது?",
+          "endFrame": 452,
+          "estimatedSeconds": 4.28,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b004",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 324
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "இந்த வரவேற்பை எப்ப நிறுத்தப் போறோம்? வெளிய நாலு பேர் காத்திருக்காங்க.",
+          "endFrame": 594,
+          "estimatedSeconds": 4.72,
+          "expression": "neutral",
+          "gesture": "both palms",
+          "id": "b005",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 452
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "வெளிய போகும்போதும் வணக்கம்னு சொல்லுது. திரும்பி வந்துட்டாங்க.",
+          "endFrame": 696,
+          "estimatedSeconds": 3.4,
+          "expression": "neutral",
+          "gesture": "right hand",
+          "id": "b006",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 594
+        }
+      ],
+      "startFrame": 209
+    },
+    {
+      "background": "lab-01",
+      "beat": "Conflict",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 936,
+      "id": "s03",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "pair",
+          "dialogue": "சிவா, இங்கே பாரு. அதோட வணக்கத்தையே மைக் திரும்பக் கேக்குது!",
+          "endFrame": 829,
+          "estimatedSeconds": 4.43,
+          "expression": "confused",
+          "gesture": "both palms",
+          "id": "b007",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 696
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "சரி, வணக்கத்துக்குப் பதிலா சின்ன பீப் வைக்கிறேன்.",
+          "endFrame": 936,
+          "estimatedSeconds": 3.55,
+          "expression": "confused",
+          "gesture": "open palm",
+          "id": "b008",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 829
+        }
+      ],
+      "startFrame": 696
+    },
+    {
+      "background": "lab-01",
+      "beat": "Escalation",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1153,
+      "id": "s04",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "point",
+          "camera": "pair",
+          "dialogue": "பிரியங்கா சொன்னது சரி. இப்போ பீப்புக்குப் பதில் பீப்பு!",
+          "endFrame": 1051,
+          "estimatedSeconds": 3.84,
+          "expression": "skeptical",
+          "gesture": "index",
+          "id": "b009",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 936
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "question",
+          "dialogue": "நான் தும்மினதும் ஏன் மூணு தடவை சொல்லுது?",
+          "endFrame": 1153,
+          "estimatedSeconds": 3.4,
+          "expression": "confused",
+          "gesture": "right hand",
+          "id": "b010",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1051
+        }
+      ],
+      "startFrame": 936
+    },
+    {
+      "background": "lab-01",
+      "beat": "Climax",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1556,
+      "id": "s05",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற.",
+          "endFrame": 1255,
+          "estimatedSeconds": 3.4,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b011",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "aari": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "aari",
+          "startFrame": 1153
+        },
+        {
+          "angle": "eye level",
+          "body": "present",
+          "camera": "pair",
+          "dialogue": "ராம், இப்ப கை தட்டிப் பாரு. ஒரே வணக்கம். அடுத்து அமைதி!",
+          "endFrame": 1401,
+          "estimatedSeconds": 4.87,
+          "expression": "smirk",
+          "gesture": "open palm",
+          "id": "b012",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "siva"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "john",
+          "startFrame": 1255
+        },
+        {
+          "angle": "eye level",
+          "body": "explain",
+          "camera": "pair",
+          "dialogue": "அடுத்த தடவை நம்ம டெமோ மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்.",
+          "endFrame": 1556,
+          "estimatedSeconds": 5.16,
+          "expression": "smirk",
+          "gesture": "right hand",
+          "id": "b013",
+          "listener": {
+            "action": "listen",
+            "expression": "thinking",
+            "id": "john"
+          },
+          "positions": {
+            "john": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            },
+            "siva": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            }
+          },
+          "speaker": "siva",
+          "startFrame": 1401
+        }
+      ],
+      "startFrame": 1153
+    },
+    {
+      "background": "lab-01",
+      "beat": "Resolution",
+      "characters": [
+        "john",
+        "ram",
+        "siva",
+        "priyanka",
+        "aari"
+      ],
+      "endFrame": 1800,
+      "id": "s06",
+      "location": "lab-01",
+      "props": [
+        "chair",
+        "desk",
+        "laptop"
+      ],
+      "shots": [
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "question",
+          "dialogue": "இந்த வசதியை நம்ம குழுக் கூட்டத்துலயும் வைக்கலாமே?",
+          "endFrame": 1658,
+          "estimatedSeconds": 3.4,
+          "expression": "skeptical",
+          "gesture": "both palms",
+          "id": "b014",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "ram"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "priyanka",
+          "startFrame": 1556
+        },
+        {
+          "angle": "eye level",
+          "body": "shrug",
+          "camera": "reaction",
+          "dialogue": "முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்.",
+          "endFrame": 1800,
+          "estimatedSeconds": 4.72,
+          "expression": "smile",
+          "gesture": "both palms",
+          "id": "b015",
+          "listener": {
+            "action": "listen",
+            "expression": "skeptical",
+            "id": "priyanka"
+          },
+          "positions": {
+            "priyanka": {
+              "facing": "left",
+              "x": 550,
+              "y": 0
+            },
+            "ram": {
+              "facing": "right",
+              "x": 191,
+              "y": 0
+            }
+          },
+          "speaker": "ram",
+          "startFrame": 1658
+        }
+      ],
+      "startFrame": 1556
+    }
+  ],
+  "schemaVersion": 1,
+  "script": "[Hook]\nJohn: யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும்.\nRam: நீ பேசுறதை முடிக்கத்தான் கை தட்டினேன், ஜான்.\n\n[Setup]\nJohn: ஆரி டிசைன் பண்ணது இது. சத்தம் கேட்டா வரவேற்கும்.\nSiva: அப்போ நம்ம லேப்ல ஏன் அரை மணி நேரமா வரவேற்குது?\nRam: இந்த வரவேற்பை எப்ப நிறுத்தப் போறோம்? வெளிய நாலு பேர் காத்திருக்காங்க.\nSiva: வெளிய போகும்போதும் வணக்கம்னு சொல்லுது. திரும்பி வந்துட்டாங்க.\n\n[Conflict]\nPriyanka: சிவா, இங்கே பாரு. அதோட வணக்கத்தையே மைக் திரும்பக் கேக்குது!\nJohn: சரி, வணக்கத்துக்குப் பதிலா சின்ன பீப் வைக்கிறேன்.\n\n[Escalation]\nRam: பிரியங்கா சொன்னது சரி. இப்போ பீப்புக்குப் பதில் பீப்பு!\nSiva: நான் தும்மினதும் ஏன் மூணு தடவை சொல்லுது?\n\n[Climax]\nAari: பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற.\nJohn: ராம், இப்ப கை தட்டிப் பாரு. ஒரே வணக்கம். அடுத்து அமைதி!\nSiva: அடுத்த தடவை நம்ம டெமோ மாதிரி குழப்பம் வராம நானே சரி பார்க்கிறேன்.\n\n[Resolution]\nPriyanka: இந்த வசதியை நம்ம குழுக் கூட்டத்துலயும் வைக்கலாமே?\nRam: முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்.",
+  "settings": {
+    "idea": "புராஜெக்ட் டெமோ",
+    "language": "ta",
+    "number": 1,
+    "provider": "offline",
+    "ratio": "9:16",
+    "seconds": 60,
+    "style": "2D"
+  },
+  "summary": "யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும். சிவா, இங்கே பாரு. அதோட வணக்கத்தையே மைக் திரும்பக் கேக்குது! பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற.",
+  "thread": {
+    "fromEpisode": 1,
+    "owner": "siva",
+    "task": "Check the next group decision"
+  },
+  "timingNote": "Estimated from word counts and pauses. Frame targets are provisional until voice timing.",
+  "title": "கை தட்டாதீங்க!",
+  "variant": 0
+}

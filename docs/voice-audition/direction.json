@@ -1,0 +1,114 @@
+[
+ {
+  "character": "john",
+  "language": "ta-IN",
+  "dialogue": "மச்சான், ஊட்டிக்கு டிக்கெட் புக் பண்ணிட்டியா?",
+  "listener": "siva",
+  "previous_speaker": null,
+  "emotion": "curious",
+  "intensity": 0.42,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Invite an answer with a light upward finish.",
+  "emphasis_words": [
+   "ஊட்டிக்கு"
+  ],
+  "pause_before_ms": 175,
+  "pause_after_ms": 250
+ },
+ {
+  "character": "siva",
+  "language": "ta-IN",
+  "dialogue": "ஆமாண்டா! ஜன்னல் சீட் கூட புக் பண்ணிட்டேன்!",
+  "listener": "ram",
+  "previous_speaker": "john",
+  "emotion": "excited",
+  "intensity": 0.76,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Pick up the pace, then land the key word.",
+  "emphasis_words": [
+   "பண்ணிட்டேன்"
+  ],
+  "pause_before_ms": 120,
+  "pause_after_ms": 135
+ },
+ {
+  "character": "ram",
+  "language": "ta-IN",
+  "dialogue": "ஒரு நிமிஷம்... டேய், இது ஊட்டி ட்ரெயின் இல்லடா!",
+  "listener": "john",
+  "previous_speaker": "siva",
+  "emotion": "confused",
+  "intensity": 0.76,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Hesitate before the contradiction.",
+  "emphasis_words": [
+   "ஊட்டி"
+  ],
+  "pause_before_ms": 175,
+  "pause_after_ms": 135
+ },
+ {
+  "character": "john",
+  "language": "ta-IN",
+  "dialogue": "அப்போ எந்த ட்ரெயின்?",
+  "listener": "ram",
+  "previous_speaker": "ram",
+  "emotion": "confused",
+  "intensity": 0.42,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Hesitate before the contradiction.",
+  "emphasis_words": [
+   "எந்த"
+  ],
+  "pause_before_ms": 260,
+  "pause_after_ms": 250
+ },
+ {
+  "character": "ram",
+  "language": "ta-IN",
+  "dialogue": "இது சென்னை போற ட்ரெயின்டா!",
+  "listener": "siva",
+  "previous_speaker": "john",
+  "emotion": "comedy punchline",
+  "intensity": 0.76,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Hold before the reveal. End cleanly and let the listener react.",
+  "emphasis_words": [
+   "சென்னை"
+  ],
+  "pause_before_ms": 430,
+  "pause_after_ms": 380
+ },
+ {
+  "character": "siva",
+  "language": "ta-IN",
+  "dialogue": "அப்போ ஊட்டிக்கு நாளைக்கு போயிடலாம் மச்சான்!",
+  "listener": "john",
+  "previous_speaker": "ram",
+  "emotion": "playful",
+  "intensity": 0.76,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Keep the first half straight. Let the joke emerge.",
+  "emphasis_words": [
+   "ஊட்டிக்கு"
+  ],
+  "pause_before_ms": 175,
+  "pause_after_ms": 135
+ },
+ {
+  "character": "john",
+  "language": "ta-IN",
+  "dialogue": "அடப்பாவி!",
+  "listener": "john",
+  "previous_speaker": "siva",
+  "emotion": "surprised",
+  "intensity": 0.76,
+  "speaking_style": "conversation",
+  "delivery_instruction": "Stop, take a short breath and lift the question.",
+  "emphasis_words": [
+   "அடப்பாவி"
+  ],
+  "pause_before_ms": 175,
+  "pause_after_ms": 380
+ }
+]

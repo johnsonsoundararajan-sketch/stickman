@@ -1,0 +1,280 @@
+{
+  "job": "68257a5640a1a6683a01481363a5e8caf5e25adba002be35e022692696998302",
+  "sha256": "d899c97648eee394149a7fb7d5c6ec966af3f94a9b8c4f000080d01b4b0aad60",
+  "seconds": 40.00681449999999,
+  "measure": "\r\n\r\n  Integrated loudness:\r\n    I:         -15.9 LUFS\r\n    Threshold: -26.5 LUFS\r\n\r\n  Loudness range:\r\n    LRA:         2.0 LU\r\n    Threshold: -36.6 LUFS\r\n    LRA low:   -17.7 LUFS\r\n    LRA high:  -15.7 LUFS\r\n\r\n  True peak:\r\n    Peak:       -1.9 dBFS\r\n[out#0/null @ 0000024694c52a00] video:0KiB audio:2812KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\r\nsize=N/A time=00:00:30.00 bitrate=N/A speed= 204x elapsed=0:00:00.14    \r\n",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 40,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1088,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt470bg",
+        "chroma_location": "center",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 460800,
+        "duration": "30.000000",
+        "bit_rate": "945615",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "900",
+        "nb_read_frames": "900",
+        "extradata_size": 50,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "ICC Profile"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1440000,
+        "duration": "30.000000",
+        "bit_rate": "191424",
+        "nb_frames": "1408",
+        "nb_read_frames": "1407",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "outputs/Phase4-d4ad5a974e600d.part.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "30.000000",
+      "size": "4299570",
+      "bit_rate": "1146552",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.16.100"
+      }
+    }
+  },
+  "profiles": {
+    "john": {
+      "provider": "edge",
+      "id": "ta-IN-ValluvarNeural",
+      "rate": 3,
+      "pitch": 3
+    },
+    "ram": {
+      "provider": "edge",
+      "id": "ta-LK-KumarNeural",
+      "rate": -3,
+      "pitch": -4
+    },
+    "siva": {
+      "provider": "edge",
+      "id": "ta-SG-AnbuNeural",
+      "rate": 6,
+      "pitch": 5
+    },
+    "priyanka": {
+      "provider": "edge",
+      "id": "ta-IN-PallaviNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "aari": {
+      "provider": "edge",
+      "id": "ta-MY-SuryaNeural",
+      "rate": 2,
+      "pitch": 1
+    }
+  },
+  "lines": [
+    {
+      "actor": "john",
+      "text": "இது நான் கண்டுபிடிச்ச பொய் கண்டுபிடிக்கும் மெஷின்!",
+      "startFrame": 4,
+      "endSample": 160768,
+      "first": 5,
+      "last": 91,
+      "method": "Rhubarb phonetic + energy gate"
+    },
+    {
+      "actor": "ram",
+      "text": "இது உன் சொந்த ஐடியாவா?",
+      "startFrame": 106,
+      "endSample": 272128,
+      "first": 6,
+      "last": 58,
+      "method": "Rhubarb phonetic + energy gate"
+    },
+    {
+      "actor": "john",
+      "text": "ஆமா, என்னோடதுதான்!",
+      "startFrame": 176,
+      "endSample": 371456,
+      "first": 5,
+      "last": 48,
+      "method": "Rhubarb phonetic + energy gate",
+      "buzzFrame": 232.76
+    },
+    {
+      "actor": "aari",
+      "text": "இரு, நானும் சோதிச்சுப் பாக்குறேன்.",
+      "startFrame": 246,
+      "endSample": 520320,
+      "first": 5,
+      "last": 73,
+      "method": "Rhubarb phonetic + energy gate"
+    },
+    {
+      "actor": "aari",
+      "text": "நேத்து ராத்திரி முழுக்கப் படிச்சேன்.",
+      "startFrame": 332,
+      "endSample": 654464,
+      "first": 6,
+      "last": 71,
+      "method": "Rhubarb phonetic + energy gate",
+      "buzzFrame": 409.64
+    },
+    {
+      "actor": "priyanka",
+      "text": "சிவா, நீ இன்னைக்கு கிளாஸுக்கு ஏன் வரல?",
+      "startFrame": 423,
+      "endSample": 831168,
+      "first": 6,
+      "last": 90,
+      "method": "Rhubarb phonetic + energy gate"
+    },
+    {
+      "actor": "siva",
+      "text": "எனக்கு உடம்பு சரியில்ல.",
+      "startFrame": 526,
+      "endSample": 931456,
+      "first": 5,
+      "last": 45,
+      "method": "Rhubarb phonetic + energy gate",
+      "buzzFrame": 582.76
+    },
+    {
+      "actor": "ram",
+      "text": "உண்மையான காரணம் என்ன?",
+      "startFrame": 596,
+      "endSample": 1053824,
+      "first": 6,
+      "last": 56,
+      "method": "Rhubarb phonetic + energy gate"
+    },
+    {
+      "actor": "siva",
+      "text": "கனவுல கிளாஸுக்கு வந்துட்டேன். அதான் எழுந்திருக்கல!",
+      "startFrame": 665,
+      "endSample": 1250624,
+      "first": 5,
+      "last": 110,
+      "method": "Rhubarb phonetic + energy gate"
+    },
+    {
+      "actor": "priyanka",
+      "text": "அட, இப்ப மெஷின் சத்தமே போடலையே!",
+      "startFrame": 798,
+      "endSample": 1423104,
+      "first": 6,
+      "last": 85,
+      "method": "Rhubarb phonetic + energy gate"
+    }
+  ]
+}

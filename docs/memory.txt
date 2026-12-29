@@ -1,0 +1,8 @@
+HD=False peak sampled aggregate working set 858054656 bytes
+HD=True peak sampled aggregate working set 1475727360 bytes
+HD=False peak sampled aggregate working set 953655296 bytes
+HD=True peak sampled aggregate working set 1672421376 bytes
+HD=False peak sampled aggregate working set 1003544576 bytes
+HD=True peak sampled aggregate working set 1134592000 bytes
+HD=True peak sampled aggregate working set 1067118592 bytes
+HD=True peak sampled aggregate working set 1839988736 bytes
