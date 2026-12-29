@@ -1,0 +1,17 @@
+0
+R ஒரு நிமிஷம். இங்க எல்லாமே ஒரே பேரு போல இருக்கே. வித்தியாசம் என்ன?|Wait. These names all look alike. What's the difference?
+S கடைசியில ஒரு பூஜ்ஜியம் சேர்த்தேன். அடுத்தவன் இன்னொரு பூஜ்ஜியம் சேர்த்தான்.|I added a zero. The next person added one more.
+A அதுல ஆறு பூஜ்ஜியம் இருக்கிறதுதான் கடைசி ஃபைலா?|So the one with six zeroes is the last file?
+J இல்ல. அதுக்கு மேல எண்ண முடியாம மறுபடியும் ஒண்ணுல ஆரம்பிச்சேன்.|No. I lost count after that and started at one again.
+
+1
+S இன்னொரு வழி இருக்கு. தலைப்பைப் பார்த்தா நான் எழுதினது தெரியும்.|I can spot my work by looking at the heading.
+P எப்படிடா? எல்லாருக்கும் ஒரே தலைப்பு தானே கொடுத்தாங்க?|How? We all got the same assignment title.
+S எல்லாரும் தலைப்புக்குக் கீழே கோடு போட்டிருப்பாங்க. நான் மேல போட்டேன்.|Everyone else put a line under the heading. Mine goes above it.
+R அதுக்குத்தான் ஒரு மணி நேரம் லேப்டாப்பைக் குடுக்காம வெச்சிருந்தியா?|Is that why you kept the laptop to yourself for an hour?
+
+3
+S நம்ம கேள்விக்கு யாராவது பதில் எழுதினது நிச்சயம் தானே?|Are we sure somebody actually answered the question?
+P நான் ஆறு பக்கம் எழுதினேன். ஆரி அட்டவணை போட்டான்.|I wrote six pages. Aari made the tables.
+R நான் வரைபடம் போட்டேன். ஜான், நீ என்ன செஞ்சே?|I drew the diagrams. John, what was your contribution?
+J எல்லாத்தையும் ஒரே ஃபைலா சேத்தேன். அதை மட்டும் தான் இப்ப தேடுறோம்.|I merged it all into one file. That's the only one we're missing.

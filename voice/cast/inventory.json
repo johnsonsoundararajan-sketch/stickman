@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ta-IN-PallaviNeural",
+    "gender": "Female",
+    "locale": "ta-IN"
+  },
+  {
+    "id": "ta-IN-ValluvarNeural",
+    "gender": "Male",
+    "locale": "ta-IN"
+  },
+  {
+    "id": "ta-MY-SuryaNeural",
+    "gender": "Male",
+    "locale": "ta-MY"
+  },
+  {
+    "id": "ta-SG-AnbuNeural",
+    "gender": "Male",
+    "locale": "ta-SG"
+  },
+  {
+    "id": "ta-LK-KumarNeural",
+    "gender": "Male",
+    "locale": "ta-LK"
+  }
+]

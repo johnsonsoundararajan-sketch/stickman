@@ -1,0 +1,47 @@
+{
+  "aari": {
+    "profile": {
+      "provider": "edge",
+      "id": "ta-MY-SuryaNeural",
+      "rate": 2,
+      "pitch": 1
+    },
+    "sample": "0909d9c567503090096921fb97f0ac75c40f08cbe77be37ccbd2b1862ac7c56e"
+  },
+  "john": {
+    "profile": {
+      "provider": "edge",
+      "id": "ta-IN-ValluvarNeural",
+      "rate": 3,
+      "pitch": 3
+    },
+    "sample": "777724e236d68bfaf0dd2327d5e1e59d4cb440916c5b02302dd86b0455fa5ef6"
+  },
+  "priyanka": {
+    "profile": {
+      "provider": "edge",
+      "id": "ta-IN-PallaviNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "sample": "d2865ee4621d3b1ed268e14dd530b7e851b9ead22a01782637e1babfcac873e7"
+  },
+  "ram": {
+    "profile": {
+      "provider": "edge",
+      "id": "ta-LK-KumarNeural",
+      "rate": -3,
+      "pitch": -4
+    },
+    "sample": "86dbbff820b5940c22e978ee4c6af1ffe9f749d1d3666a61092efb31f337d910"
+  },
+  "siva": {
+    "profile": {
+      "provider": "edge",
+      "id": "ta-SG-AnbuNeural",
+      "rate": 6,
+      "pitch": 5
+    },
+    "sample": "54fa230044e975b06bf17fa3bdb91d94bff1c780610931069f0e36fbd698640e"
+  }
+}

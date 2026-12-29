@@ -1,0 +1,65 @@
+project|சத்தம் கேட்டு அதுவே பேசிக்கிட்டிருந்த மெஷின்|the machine that talked to itself
+S இந்த வரவேற்பை எப்ப நிறுத்தப் போறோம்? வெளிய நாலு பேர் காத்திருக்காங்க.|When does the welcome end? Four people are waiting outside.
+R அவங்க உள்ளே வரட்டுமே. அவங்களுக்காகத்தானே செஞ்சோம்?|Let them come in. We built this for them.
+S வெளிய போகும்போதும் வணக்கம்னு சொல்லுது. திரும்பி வந்துட்டாங்க.|It welcomed them on the way out. They came back in.
+P வரவேற்பு சோதனைக்கு இவ்வளவு நேரம் வரிசையிலேயே நின்னுட்டாங்களா?|Have they been queuing for a greeting this whole time?
+
+hostel|பசிக்கலனு பேரு வெச்சு வாங்கின சாப்பாடு|the lunch ordered for Not Hungry
+A அந்த அஞ்சாவது ஆளுக்கு வேற எதுவும் சேர்த்திருக்கியா?|Did you add any extras for person number five?
+S தயிர் மட்டும் வேணும்னு அடிச்சேன். அது எங்கே போச்சு?|I asked for just curd. Where did that go?
+P பசிக்கலங்கிறவருக்கு முழுச் சாப்பாடு. சிவாவுக்கு வெறும் தயிர்.|A full lunch for Not Hungry. Just curd for Siva.
+R அவங்க ரெண்டு பேரையும் ஒண்ணா உட்கார வெச்சா பிரச்சினை தீர்ந்தது.|Sit those two together and lunch is sorted.
+
+exam|ராம் பேருக்குப் பதிலா சர்க்யூட் சொன்ன பயிற்சி|Ram rehearsing the circuit instead of his name
+A வைவாவுல சார் அமைதியா இருந்தா நீ என்ன பண்ணுவே?|What if the professor stays silent?
+R நானும் அமைதியா இருப்பேன். யார் முதல்ல பேசுறாங்கன்னு பார்க்கலாம்.|I'll stay quiet too. Let's see who speaks first.
+J நீ சொன்ன பதில் சரியான்னு யோசிச்சுட்டு இருந்தா?|What if he's thinking about your answer?
+S இவன் இன்னும் பதிலே சொல்லலையே. அதுதான் இவன் திட்டம்.|He hasn't given one yet. That's his whole strategy.
+
+assignment|பதினொரு ஃபைனல் ஃபைல் குழப்பம்|the eleven final files
+A நேத்து யாருக்கு கடைசியா ஃபைலை அனுப்பினே? அவங்ககிட்ட கேட்கலாம்.|Who got the last copy yesterday? We can ask them.
+J எனக்கே மெயில் பண்ணிக்கிட்டேன். பாதுகாப்புக்கு இன்னொரு காப்பி.|I emailed it to myself. One extra copy for safety.
+P மெயில் திறந்து பாரு. இணைப்பு எங்க இருக்கு?|Open the email. Where's the attachment?
+J இணைக்க மறந்துட்டேன். ஆனா தலைப்புல முக்கியம்னு போட்டிருக்கேன்.|I forgot to attach it. I did mark it important.
+
+crush|சீனியர் பேட்ச் முழுக்கப் போன ஹாய்|the hi that went to the entire senior batch
+A அடுத்த மெசேஜ்ல ஒரு வார்த்தை கூடுதலா போடு. புரியும்.|Add one more word to the next message. That'll clear things up.
+S யாருக்குன்னு சொல்லாம ஸாரின்னு மட்டும் அனுப்பட்டுமா?|Can I just say sorry without saying who it's for?
+R வேண்டாம். எல்லாரும் பரவாயில்லனு வரிசையா அனுப்புவாங்க.|No. Everyone will reply saying it's fine.
+P அதுக்கப்புறம் நன்றி சொல்லி இன்னொரு ரவுண்டு ஆரம்பிப்பே.|And you'll thank them and start another round.
+
+interview|ஜானுக்கு பதில் சொல்ல அஞ்சு பேர் தேவைப்பட்ட இன்டர்வியூ|John needing a whole panel to answer one question
+A உன் ரெஸ்யூமேல குழுவை வழிநடத்தினேன்னு இருக்கே. ஒரு உதாரணம் சொல்லு.|Your résumé says you led a team. Give us an example.
+J போன வாரம் எல்லாரையும் சரியான நேரத்துக்கு லேபுக்குக் கூட்டிட்டு வந்தேன்.|I got the whole team to the lab on time last week.
+S ஒன்பது மணி கிளாஸுக்கு எட்டு மணின்னு பொய் சொன்னே.|You told us the nine o'clock class was at eight.
+J முடிவைப் பாருங்க. எட்டு அம்பத்தொன்பதுக்கு எல்லாரும் வந்தீங்களா இல்லையா?|Look at the result. Weren't you all there by eight fifty-nine?
+
+office|முடிஞ்ச மீட்டிங்கை மறுபடியும் கேட்ட கதை|the meeting that played twice
+S நான் சொல்லாத விஷயத்துக்குக் கூட எல்லாரும் சிரிக்கிறாங்க பாரு.|Look, everyone's laughing at something I didn't say.
+R அது நீயே நேத்து சொன்ன ஜோக். இன்னிக்குக் கூடவா மறந்துட்டே?|It was your joke yesterday. You've forgotten already?
+J அப்போ என் ஜோக்குக்கு யாருமே சிரிக்காதது மட்டும் சரியா கேட்டுச்சா?|Did I hear right that nobody laughed at mine?
+P அந்த இடத்துல சத்தம் கம்மியாயிடுச்சுன்னு நினைச்சுக்கோ.|Let's say the volume dipped at that point.
+
+travel|அஞ்சு பேருக்கு அஞ்சு வண்டி பிடிச்சது|booking five rides for five friends
+A ஒரே ஊருக்குத்தானே போறோம்? சேருற நேரம் என்ன?|At least we're going to the same place. When do we arrive?
+S ஒருத்தர் காலையில. அடுத்தவங்க மதியம். நான் சாயங்காலம்.|One in the morning. Another at noon. I get there in the evening.
+R அப்போ முதல்ல போறவன் என்ன பண்றது?|What does the first person do till then?
+J கடைசியா வர்றவனை வரவேற்க ஒரு கூட்டம் ஏற்பாடு பண்ணலாம்.|Organise a reception for the last arrival.
+
+friendship|பிறந்தநாள் கொண்டாடுறவங்களையே அட்மின் ஆக்கினது|making the birthday girl the surprise party admin
+P என் கிட்ட ஒரு கேள்வி கேட்டிருக்கீங்க. அவளுக்கு என்ன பிடிக்கும்னு.|You asked me a question here. What does she like?
+R நீயும் பதில் அனுப்பினியே. அது உனக்குத்தான்னு தெரியாதா?|You answered too. Didn't you realise it was about you?
+P யாரோ வேற பிரியங்கான்னு நினைச்சு ஸ்ட்ராபெர்ரின்னு போட்டேன்.|I thought it was another Priyanka and typed strawberry.
+S அப்போ நம்ம குழுவுல யாருக்குமே ஸ்ட்ராபெர்ரி பிடிக்காதா?|So nobody in this group actually likes strawberry?
+
+college|ரோல் நம்பர் இல்லாத கெஸ்ட் கணக்கு|the Guest login with no roll number
+A இந்தப் பேரு எப்ப வந்ததுன்னு உள்ளே போய்ப் பார்ப்போம்.|Let's look up when this person arrived.
+R நம்ம எல்லாருக்கும் முன்னாடி வந்திருக்கு. கடைசியாத்தான் போயிருக்கு.|First in, last out. Even before all of us.
+S லேப்லயே தங்குறதுக்கு யாருக்கு அனுமதி குடுத்தாங்க?|Who got permission to live in the lab?
+J ஒரு நிமிஷம். நான் தான் நேத்து கதவைப் பூட்டினேன்!|Wait a minute. I locked the door myself yesterday!
+
+everyday|நாலு ரூபாய்க்கு அஞ்சு டைரக்டர் போட்டது|the four-rupee company with five directors
+A மீதியை யாருக்காவது கொடுத்தா அடுத்த தடவை அவங்க செலவு செய்யலாமே.|Give the balance to someone to spend next time.
+S என் கிட்ட குடுங்க. பாதுகாப்பா நான் பார்த்துக்கிறேன்.|Give it to me. I'll keep it safe.
+R நேத்து உன்கிட்ட குடுத்த பத்து ரூபா எங்கே?|Where's the ten I gave you yesterday?
+S அதுவும் பாதுகாப்பா இருக்கு. கடைக்காரர்கிட்ட.|Also perfectly safe. With the shopkeeper.

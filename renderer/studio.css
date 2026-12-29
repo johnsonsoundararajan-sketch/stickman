@@ -1,0 +1,50 @@
+body{background:#101820;color:#f4f4ef;font:16px/1.5 "Segoe UI",system-ui,sans-serif;width:min(1080px,93vw);margin:0 auto 70px;color-scheme:dark}
+header,header strong,.banner,#castPanel summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 0;border-bottom:1px solid #34414b}
+header strong{font-size:22px;letter-spacing:-.8px}
+header span,.kicker{font-size:11px;font-weight:750;letter-spacing:2.3px;color:#9db0bc}
+.kicker{color:#ffb85d}
+.banner{margin:4px 0 20px;overflow:hidden;background:radial-gradient(ellipse at 76% 100%,#294d51,transparent 46%);border-bottom:1px solid #37504e}
+#castArt{width:51%;border-radius:0;align-self:end}
+#stories .banner h1{font-size:clamp(28px,3.6vw,46px);line-height:1.12;margin:9px 0;letter-spacing:-1.7px}
+#stories .banner p{color:#bbcad1;margin:0}
+#stories{margin:16px auto}
+#stories .card{background:#192530;border-color:#32424e;padding:24px;border-radius:16px;margin:16px 0}
+#stories h2{font-size:21px;letter-spacing:-.5px}
+#stories .fields{margin:18px 0 3px;grid-template-columns:repeat(6,minmax(0,1fr))}
+#stories input,#stories select,#stories textarea{background:#101c26;border:1px solid #40525e;color:#f6f6f3;font-size:15px;min-height:44px;max-width:100%}
+#stories label{font-size:13px;color:#c1ced6}
+#stories input[type=checkbox]{width:18px;min-height:0;height:18px;vertical-align:middle;margin:0 6px 2px 0}
+#stories button,#stories #episodeFile{border-radius:9px;background:#253543;color:#e9f2f6;padding:12px 17px;border:1px solid #455864;line-height:1.35;font-weight:650}
+#stories button.primary,#stories #episodeFile{background:#ffb456;color:#251b13;border-color:#ffb456;text-decoration:none}
+#stories #accept{background:#74d8be;border-color:#74d8be;color:#101f22}
+#stories .quiet,#stories #sourceNote,#stories #episodeProgress{color:#adc1cc;font-size:14px}
+#stories #sourceNote{margin:1px 0 20px}
+#stories .tag{background:#143635;border-color:#2e5550;font-size:12px}
+#stories #castPanel{padding:0 24px}
+#stories #castPanel summary,.library summary{padding:18px 0;cursor:pointer;font-weight:650;color:#eef5f3}
+#castState{font-size:14px;color:#83dec7;margin-left:auto}
+#castPanel>summary:after{content:'＋';color:#83dec7}
+#castPanel[open]>summary:after{content:'−'}
+#stories #voices{border:0;border-radius:0;border-top:1px solid #354856;margin:0;padding:14px 0;background:none}
+#voices .vr select{width:auto;flex:1;min-width:150px;margin:0}
+#voices .vr input{margin:0}
+#stories #voices input[type=number]{width:88px;margin:0 6px}
+#stories #voices .vr label{flex:none}
+#voiceMap{display:grid;gap:8px;grid-template-columns:repeat(5,minmax(0,1fr))}
+#stories #voiceMap button{text-align:left;overflow-wrap:anywhere}
+#voiceMap span{display:block;color:#91dbc9;margin-top:4px;font-weight:400}
+#stories #episodeFilm{margin-top:18px;padding:20px 0;border-top:1px solid #3b505b}
+#episodeMovie{background:#070c11;object-fit:contain}
+#episodeProgressBar{accent-color:#7be5c1;margin-top:16px}
+#episodeProgress{white-space:pre-wrap;overflow-wrap:anywhere}
+#filmControls .row{margin-bottom:14px}
+#stories #movieInfo{color:#93d9c7}
+.library{border-top:1px solid #34454f}
+.library summary{color:#b7cdd5;font-size:14px}
+#stories .row>*{min-width:0}
+#stories #script{font-family:"Nirmala UI","Segoe UI",sans-serif;padding:18px;font-size:17px;line-height:1.9}
+#stories .quiet:empty,#stories p:empty{display:none}
+@media(max-width:980px){#stories .fields{grid-template-columns:repeat(3,minmax(0,1fr))}.banner>div{padding:12px 0}}
+@media(max-width:680px){.banner{display:block;text-align:center;background:radial-gradient(ellipse at 50% 100%,#294d51,transparent 60%)}#castArt{display:block;margin:auto;width:94%}header strong{font-size:18px}header span{letter-spacing:1px;font-size:9px}#stories .card,#stories #castPanel{padding:15px}#stories #castPanel{padding-block:0}#stories .fields,#voiceMap{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#stories .row label{flex:1 1 100%!important}#stories button{padding:10px 12px}#castState{font-size:12px}#stories input,#stories select{font-size:14px;padding-inline:7px}#stories .banner p{font-size:14px}#stories .row{gap:7px}#stories h2{font-size:19px}}
+#stories #diagnostics{margin:0 0 12px;border:0}#stories #diagnostics summary{font-size:13px;padding:0;color:#95cabb}#stories #history p,#stories #sourceNote{font-size:13px}#stories #voices select{max-width:100%}#stories #voiceMap button span{font-size:12px}#stories #voices #vline{width:100%}#stories .vr>*{min-width:0}#voices details{max-width:100%}#stories #voices #vrate,#stories #voices #vpitch{display:inline-block}

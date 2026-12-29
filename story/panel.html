@@ -1,0 +1,54 @@
+<style>
+#stories{--light:#eef6ee;display:block;color:var(--light);margin:22px 0 36px;font-size:15px}
+#stories *{box-sizing:border-box}#stories h1{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:10px 0}
+#stories h2{font-size:21px;margin:0}#stories p{line-height:1.65;margin:9px 0}
+#stories .card{background:#172f43;border:1px solid #345065;border-radius:18px;padding:clamp(15px,2.4vw,28px);margin:18px 0}
+#stories .row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}#stories .between{justify-content:space-between}
+#stories .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:14px}
+#stories label{font-size:13px;letter-spacing:.3px;display:block;color:#bad0de;font-weight:600}
+#stories input,#stories select,#stories textarea{background:#0f2435;color:#fff9e7;font:15px/1.6 system-ui,'Nirmala UI';padding:11px 12px;width:100%;min-width:0;border:1px solid #436175;border-radius:9px;margin:6px 0 12px}
+#stories textarea{font-size:17px;resize:vertical;line-height:1.9}
+#stories button{font:600 14px system-ui;background:#254359;border:1px solid #466378;color:#f8f4e8;border-radius:9px;padding:12px 17px;cursor:pointer}
+#stories button.primary{background:#82e1c4;color:#082b29;border-color:transparent}
+#stories button:hover{filter:brightness(1.12)}#stories :disabled{opacity:.6;cursor:default}
+#stories :focus-visible{outline:3px solid #fac375;outline-offset:2px}
+#stories .quiet{color:#adc7d8;font-size:14px}#stories .tag{display:inline-block;border:1px solid #49766e;color:#86e5c7;border-radius:20px;padding:6px 12px;font-size:13px}
+#stories [hidden]{display:none!important}#stories summary{cursor:pointer;padding:12px 0;color:#83dbcb}
+#stories details{border-top:1px solid #395569;margin-top:12px;overflow-wrap:anywhere}
+#stories #feedback{color:#ffd496;white-space:pre-wrap}
+#stories .shot{padding:12px 0;border-bottom:1px solid #304b60;line-height:1.7}
+#stories .shot b{color:#f4bd7b}#stories .sub{font-size:13px;color:#b7cede}
+#stories .hero{width:100%;display:block;max-height:185px;object-fit:contain;background:#fff4da;border-radius:14px}
+#stories fieldset{padding:0;border:0;min-width:0;margin:0}#stories .row label{flex:1;min-width:150px}
+#stories a{font-size:14px;letter-spacing:0}
+</style>
+<section id="stories">
+<div class="row between"><h1>Story studio</h1><span class="tag" id="ready">Checking local memory…</span></div>
+<p class="quiet">Write a complete episode with John, Ram, Siva, Priyanka and Aari.</p>
+<img class="hero" src="assets/lineup.png" alt="Triple Circuit cast in the electronics lab series">
+<div class="card">
+<div class="fields"><label>Episode<select id="episode"></select></label>
+<label>Duration<select id="seconds"><option value="60">1 minute</option><option value="120">2 minutes</option><option value="180">3 minutes</option></select></label>
+<label>Language<select id="language"><option value="ta">தமிழ் · Tamil</option><option value="en">English</option></select></label>
+<label>Animation style<select id="style"><option>2D</option><option>2.5D</option></select></label>
+<label>Aspect ratio<select id="ratio"><option>9:16</option><option>16:9</option></select></label></div>
+<div class="row"><label>Story source<select id="provider"><option value="offline">Offline procedural composer</option><option value="manual">Manual entry</option><option value="online" disabled>OpenRouter free · not configured</option></select></label>
+<label style="flex:2">Story idea · optional<input id="idea" maxlength="240" placeholder="விடுதி சாப்பாடு, exam, crush, bus trip…"></label></div>
+<p id="sourceNote" class="quiet"></p>
+<div id="history"></div>
+<div class="row"><button class="primary" id="generate">Generate Story</button><button id="manual">Write manually</button><button id="offline" hidden>Choose offline</button><button id="retry" hidden>Retry</button></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+</div>
+<div id="editor" class="card" hidden>
+<div class="row between"><h2 id="status"></h2><span class="tag" id="runtime"></span></div>
+<p class="quiet" id="synopsis"></p>
+<label>Episode title<input id="episodeTitle" maxlength="100"></label>
+<label>Story and dialogue<textarea id="script" rows="15" spellcheck="false" aria-describedby="instruction"></textarea></label>
+<p class="quiet" id="instruction">Keep the six section headings. Each line starts with a cast member’s name followed by a colon. The last line is saved as the ending.</p>
+<div class="row"><label>Who checks the next group decision?<select id="owner"></select></label><label>Saved revisions<select id="revision"></select></label></div>
+<div class="row"><button id="save">Save Draft</button><button id="confirmStory" class="primary">Confirm Story</button><button id="accept" class="primary" hidden>Accept for continuity</button><button id="nextEpisode" hidden>Next episode →</button></div>
+<p class="quiet" id="acceptNote"></p><p id="edNotice" role="status"></p>
+<details id="plan"><summary>Animation instructions · six story beats</summary><div id="shots"></div><a id="exportPlan" download>Download story and animation JSON ↓</a></details>
+</div></section>
+<script src="renderer/story.js"></script>
+<details><summary style="cursor:pointer;font-size:22px;color:#83dbcb">Animation proofs & character rigs</summary>

@@ -1,0 +1,23 @@
+1
+P நான் கேள்வி கேக்குறேன். ராம் நேரம் பாரு. சிவா, நீ குறுக்க பேசாதே.|I'll ask the questions. Ram, keep time. Siva, no interruptions.
+S அப்ப நான் எதுக்கு இங்க உட்கார்ந்திருக்கேன்?|Then why am I sitting here?
+A நீ தான் கம்பெனி ஓனர். முடிவுல நீ தான் சம்பளம் பேசணும்.|You're the company owner. You negotiate the salary at the end.
+S அப்படியா? அப்போ ஆரம்பத்துலயே சொல்லிடுறேன். சம்பளம் கிடையாது.|Really? Then let me say this upfront. There's no salary.
+
+2
+R உன் ரெஸ்யூமேல மூணு மொழி தெரியும்னு போட்டிருக்கே. மூணாவது எது?|You listed three languages on your résumé. What's the third?
+J தமிழ், இங்கிலீஷ், பைதான். அதுல என்ன தப்பு?|Tamil, English and Python. What's wrong with that?
+P நாங்க கேக்குறது வாடிக்கையாளர்கிட்ட பேசுற மொழி.|We meant languages you speak to customers.
+J பைதான் தெரியாத வாடிக்கையாளரா இருந்தா முதல் ரெண்டுல பேசுவேன்.|If they don't know Python I'll use one of the first two.
+
+3
+A இந்த முறை பதில் தெரியாதுன்னு நேர்மையா சொல்லிப் பாரு.|Try admitting you don't know an answer this time.
+P சரி ஜான், இன்னும் அஞ்சு வருஷத்துல எங்க இருப்பே?|All right, John. Where will you be in five years?
+J தெரியாது. இதுக்கு எத்தனை மார்க்?|I don't know. How many marks do I get?
+R உண்மையைச் சொல்லச் சொன்னா எதிர்காலத்தையே காலியா விட்டுட்டியே!|We asked for honesty and you left your entire future blank!
+
+4
+S ஓனரா எனக்கு ஒரு கேள்வி. சம்பளம் எவ்வளவு எதிர்பார்க்கிறே?|One question from the owner. What salary are you expecting?
+J நீ தர்றேன்னு சொன்னதை விட ரெண்டு மடங்கு போதும்.|Twice what you offered will do.
+A சிவா ஆரம்பத்துல சொன்ன தொகை ஞாபகம் இருக்கா?|Do you remember Siva's opening offer?
+J அடடா! பூஜ்ஜியத்துக்கு எத்தனை மடங்கு கேட்டாலும் பிரயோஜனம் இல்லையே!|Oh no! It doesn't matter how often you double zero!

@@ -1,0 +1,164 @@
+project|project demo robot failure engineering புராஜெக்ட் திட்டம் ரோபோ டெமோ|கை தட்டாதீங்க!|Hold the applause|நம்ம டெமோ|our demo
+J யாரும் கை தட்டாதீங்க! மெஷின் மறுபடியும் ஆரம்பிச்சிடும்.|Nobody clap! You'll start the machine again.
+R நீ பேசுறதை முடிக்கத்தான் கை தட்டினேன், ஜான்.|John, I was clapping so you'd stop talking.
+A சத்தம் கேட்டா வரவேற்கிற புரோகிராம் இது.|We made a program that welcomes people when it hears a sound.
+S அப்போ நம்ம லேப்ல ஏன் அரை மணி நேரமா வரவேற்குது?|Why has it been welcoming us for half an hour?
+P அது சொல்லும் வணக்கத்தையே மைக் கேட்டுட்டு இருக்கு!|The mic keeps hearing its own welcome!
+J சரி, வணக்கத்துக்குப் பதிலா சின்ன பீப் வைக்கிறேன்.|Fine, I'll replace the welcome with a tiny beep.
+R இப்போ பீப்புக்குப் பதில் பீப்பு. நல்ல முன்னேற்றம்.|Now it answers each beep with a beep. Great progress.
+S நான் தும்மினதும் ஏன் மூணு தடவை சொல்லுது?|Why did I get three welcomes for one sneeze?
+A பேசும்போது மைக்கை நிறுத்து. முடிஞ்சதும் திரும்பத் திற.|Mute the mic while it speaks. Open it afterwards.
+J ஆச்சு! ஒரே ஒரு வணக்கம். அடுத்து அமைதி.|Done! One welcome, then silence.
+P இந்த வசதியை நம்ம குழுக் கூட்டத்துலயும் வைக்கலாமே?|Can we get that feature for our group meetings?
+R முதல்ல ஜானுக்குப் போடு. அவனே கேள்வி கேட்டு அவனே பதில் சொல்றான்.|Give it to John first. He answers his own questions.
+S எனக்கு ஒரு சந்தேகம். மெஷினுக்கு மட்டும் எப்படிப் பேசுறதை நிறுத்தக் கத்துக் கொடுத்தே?|How did you teach just the machine when to stop talking?
+
+hostel|hostel roommate room mess food hostel ஹாஸ்டல் விடுதி சாப்பாடு மெஸ்|அஞ்சாவது சாப்பாடு|The fifth lunch|மெஸ் கணக்கு|the lunch count
+S நாலு பேருக்கு சாப்பாடு கேட்டேன். அஞ்சாவது யாரு?|I ordered four lunches. Who's number five?
+P நாம அஞ்சு பேர் தானே, சிவா?|There are five of us, Siva.
+S நான் வீட்டுல சாப்பிட்டேன். எனக்கு வேண்டாம்னு போட்டிருந்தேனே!|I ate at home. I marked myself out!
+A ஹாஸ்டல் ஆர்டர் லிஸ்டை லேப்டாப்புல திறக்கிறேன்.|I'll pull up the hostel orders on the laptop.
+R இங்க சிவானு ஒண்ணு, பசிக்கலனு இன்னொண்ணு இருக்கு.|There’s a Siva and someone called Not Hungry.
+J பேரு கேக்குற இடத்துல பசிக்கலனு எழுதினது யாரு?|Who typed Not Hungry in the name field?
+S திருத்தலாம்னு திரும்பப் போயி என் பேரையும் போட்டேன்.|I went back to fix it and entered my name too.
+P அதான் ரெண்டு சாப்பாடு. இப்போ யாருக்கு பசிக்குது?|That explains the extra lunch. Who's hungry now?
+A ரெண்டும் நீக்கிட்டேன். மொத்தம் நாலு. அனுப்பவா?|Deleted both. Four in total. Shall I send it?
+S ஒரு நிமிஷம். இன்னைக்கு என்ன குழம்பு?|Hang on. What's the curry today?
+R உருளைக்கிழங்கு ரோஸ்ட்டாம். ஏன் கேக்குற?|Potato roast. Why do you ask?
+S அந்தப் பசிக்கல இருக்கட்டும். சிவாவை மட்டும் நீக்கு.|Leave Not Hungry in. Just delete Siva.
+P அஞ்சாவது சாப்பாட்டுக்குப் பேரு கிடைச்சிடுச்சு. இரண்டாவது பசி!|Lunch number five has a name now. Second appetite!
+
+exam|exam test viva revision arrear தேர்வு எக்ஸாம் பரீட்சை வைவை வாய்மொழி|கடைசி ஐந்து நிமிஷம்|Five minutes left|வைவா பயிற்சி|the viva rehearsal
+R இன்னும் அஞ்சு நிமிஷம் இருக்கு. யாராவது என்னைக் கேள்வி கேளுங்க!|Five minutes left. Somebody quiz me!
+S அஞ்சு நிமிஷத்துல என்ன படிச்சு முடிக்கப் போறே?|What can you finish studying in five minutes?
+R வைவாவுக்கு முதல் கேள்வி மட்டும் நல்லா வந்தா போதும்.|I just need a good first answer in the viva.
+J நான் சார் மாதிரி கேக்குறேன். உன் பெயர் என்ன?|I'll play the professor. What's your name?
+R அது வேண்டாம். சிலபஸ்ல இருந்து ஏதாவது கேளு.|Skip that. Ask me something from the syllabus.
+P உனக்குப் பிடிச்ச பாடம் எது? அங்கிருந்து தொடங்கலாம்.|Which subject do you like? Let's start there.
+R அப்படிக் கேட்டா அடுத்த கேள்வி அதுல இருந்தே வருமே!|Then the next question will be from that subject!
+A சரி, பிடிக்காத பாடம் எதுன்னு சொல்லு.|Fine. Tell us which one you dislike.
+R எல்லாமே சொன்னா நேரம் பத்தாது. நம்ம சர்க்யூட்டை விளக்கட்டுமா?|No time for that list. Can I explain our circuit instead?
+P இப்பதான் நீ பதில் சொல்ல ஆரம்பிச்சிருக்கே. அதையே சொல்லு.|You're finally answering. Go with the circuit.
+J சூப்பர்! ஒரு நிமிஷத்துல முழுசா விளக்கிட்டியே.|Brilliant! You explained the whole thing in a minute.
+R சார் என் பேரு கேட்டா கூட சர்க்யூட்ல இருந்தே ஆரம்பிக்கிறேன்.|Even if he asks my name, I'm starting with the circuit.
+S இப்போ எங்கிட்ட கேளுங்க. என் பேரு மட்டும் நல்லா படிச்சிருக்கேன்.|Quiz me next. I've thoroughly revised my name.
+
+assignment|assignment homework submission file report அசைன்மென்ட் சமர்ப்பி ரிப்போர்ட்|கடைசி ஃபைல் எது?|Which final file?|அசைன்மென்ட்|the assignment
+J ஃபைனல் ஃபைல் எது? இங்க பதினொரு ஃபைனல் இருக்கு!|Which file is final? I've got eleven finals!
+P ஒவ்வொரு தடவையும் நீ முடிச்சிட்டேன்னு சொன்னதுக்கு ஒரு ஃபைல்.|One for every time you said you were done.
+A அசைன்மென்ட் அனுப்ப இன்னும் பத்து நிமிஷம் தான் இருக்கு.|We've got ten minutes to submit the assignment.
+R தேதி பார்த்து கடைசியாக மாத்தினதை எடு.|Sort by date. Open the last one you changed.
+S அதுல தலைப்பு மட்டும் இருக்கு. நான் ஃபான்ட் மாத்தினேன்.|That's just the title. I changed the font.
+J சைஸ் அதிகமா இருக்கிறதைப் பார்ப்போம். அதான் முழுசா இருக்கும்.|Let's try the biggest file. It must be complete.
+P அதுல உன் போட்டோ நாலு மெகாபைட். பதில் ஒரு வரி.|Your photo takes four megabytes. The answer takes one line.
+A கேள்வியில இருக்கிற ஒரு வார்த்தையைத் தேடினா என்ன?|How about searching for a word from the question?
+R கிடைச்சிடுச்சு! பன்னிரண்டு பக்கம். அட்டவணையும் இருக்கு.|Found it! Twelve pages, tables and all.
+S அனுப்பிட்டேன். ஆனா அந்த ஃபைலுக்கு ஏன் அந்தப் பேரு?|Sent. But why did you name it that?
+J யாரும் தெரியாம அழிச்சிடக் கூடாதுன்னு வெச்சேன்.|I wanted to make sure nobody deleted it by mistake.
+P அதுக்காக பிரின்சிபல் சம்பள விவரம்னா யாருடா திறப்பா?|Who would dare open Principal's Salary Details?
+R அதுக்காக திறந்தா இன்னொரு அசைன்மென்ட்னு பேரு வெச்சிருக்கியே!|You called it Open For Another Assignment?
+
+crush|crush love romance senior proposal காதல் லவ் க்ரஷ் சீனியர்|ஒரே ஒரு ஹாய்|Just one hi|அந்த மெசேஜ்|that message
+S ஹாய் அனுப்பினேன். பதிலுக்கு பன்னிரண்டு ஹாய் வந்திருக்கு!|I sent one hi. I got twelve back!
+J இவ்வளவு நல்ல வரவேற்பு எனக்குக் கூட கிடைச்சதில்லையே.|Even I've never had such a welcome.
+S எனக்குப் பிடிச்சவங்ககிட்ட பேச இன்னைக்குத்தான் தைரியம் வந்தது.|I finally worked up the courage to message my crush.
+P யாருக்கு அனுப்பினேன்னு மேல இருக்கிற பேரைப் பாரு.|Read the name at the top of the chat.
+R சீனியர் பேட்ச் முழுக்க அனுப்பியிருக்கே டா!|You sent it to the whole senior batch!
+S அழிச்சிடலாமா? இன்னும் ஏழு பேர் டைப் பண்றாங்க.|Can I delete it? Seven more people are typing.
+A இரு, ஒரு மெசேஜ் தனியா வந்திருக்கே. படி.|Wait, there's a private message. Read it.
+S என்ன உதவி வேணும்னு அவங்களே கேக்குறாங்க!|It's her! She's asking what help I need!
+P உண்மையைச் சொல்லு. தனியா பேசணும்னு நினைச்சேன்னு.|Tell her the truth. You wanted a private chat.
+S சொல்லிட்டேன். காபி சாப்பிட வர்றேன்னு சொல்றாங்க!|I did. She said she'd meet me for coffee!
+R அப்புறம் ஏன் முகம் இப்படி இருக்கு?|Why do you still look terrified?
+S குரூப்புல மத்தவங்க எல்லாரும் எங்க வரணும்னு கேக்குறாங்க!|Everyone in the group wants to know where to meet!
+J முதல் சந்திப்புக்கே முன்னாள் மாணவர் கூட்டமா?|An alumni reunion on your very first date?
+
+interview|interview resume job placement நேர்காணல் இன்டர்வியூ வேலை ப்ளேஸ்மென்ட்|ஒரு பலவீனம்|One weakness|இன்டர்வியூ பயிற்சி|the mock interview
+P ஜான், உன்கிட்ட ஒரு குறையாவது இருக்கா?|John, do you have even one flaw?
+J இவ்வளவு பேருக்கு முன்னாடி என்னைப் பாராட்டாதே.|Please don't praise me in front of everyone.
+P இது வேலைக்கான மாதிரி இன்டர்வியூ. நேரமா பதில் சொல்லு.|This is a mock job interview. Answer properly.
+J எல்லா வேலையையும் நானே செய்யணும்னு நினைப்பேன்.|I always feel I should do everything myself.
+R உன் ரெஸ்யூமே கூட நேத்து நான் தான் எழுதினேன்.|I wrote your résumé for you yesterday.
+S நீ தனியா செஞ்ச ஒரு வேலை சொல்லு. நாங்க உதவுறோம்.|Name one thing you did alone. We'll help.
+A அவன் பதிலையும் நாமே சொன்னா எப்படி?|How does it count if we supply his answer too?
+J சரி, உதவி கேக்காம ஆரம்பிப்பேன். பாதியில மாட்டிப்பேன்.|Fine. I start without asking for help and get stuck halfway.
+P அதை மாத்த இப்ப என்ன பண்றேன்னு சொல்லு.|Now tell me what you're doing to fix that.
+J ஆரம்பிக்கிறதுக்கு முன்னாடியே யாருக்கு என்ன தெரியும்னு கேக்குறேன்.|I ask everyone what they know before I start.
+R பரவாயில்லையே. இப்போ இயல்பா பதில் வருது.|That's better. You finally sound like yourself.
+J அடுத்த கேள்விக்கு யாருக்கு பதில் தெரியும்னு இப்பவே கேக்கலாமா?|Can I ask who knows the next answer before we start?
+S வேலை கிடைச்சா எங்க அஞ்சு பேருக்கும் ஒரே ஐடியா தருவாங்களா?|If you get hired, will all five of us share a staff ID?
+
+office|office meeting boss client manager standup ஆபீஸ் அலுவலகம் மீட்டிங்|மீட்டிங்குக்கு ஒரு முடிவு|Meeting adjourned|ஆபீஸ் மீட்டிங்|the office meeting
+A ஆபீஸ் மீட்டிங் முடிஞ்சு அரை மணி நேரமாச்சு. இன்னும் யார் பேசுறது?|The office meeting ended half an hour ago. Who's still talking?
+S நம்மளோட குரல் தான். ஆனா நான் வாயே திறக்கல.|That's us. But my mouth is shut.
+P லேப்ல இருந்து இன்டர்ன்ஷிப் கூட்டத்துல சேர்ந்தது யாரெல்லாம்?|Which of us joined the internship call from the lab?
+R எல்லாரும் இதே லேப்டாப்புல தான் சேர்ந்தோம்.|We all joined on this one laptop.
+J மேனேஜர் இன்னும் கேக்குறாரா? நான் புலம்பினதும் கேட்டிருக்குமோ?|Is the manager still listening? Did he hear my rant?
+A அவரு வெளியேறிட்டாரு. இங்க நேரம் மட்டும் பின்னாடி போகுது.|He's gone. But the clock here is running backwards.
+S இரு, இப்ப நான் தும்மப் போறேன். மூணு, ரெண்டு, ஒண்ணு!|Wait, I'm about to sneeze. Three, two, one!
+P அடப்பாவி! ரெக்கார்டிங்கை மறுபடியும் ஓட விட்டிருக்கே!|You've been playing the recording all over again!
+R நிறுத்திட்டேன். இனிமே யாரும் நம்ம பேச்சைக் கேக்க மாட்டாங்க.|Stopped it. Nobody else will hear us now.
+J அப்பாடா. நான் சொன்னது ரெக்கார்டிங்குல இல்லையே?|Phew. My rant wasn't recorded, was it?
+A நீ புலம்பினப்போ மியூட்ல இருந்தே. கவலைப்படாதே.|You were muted for the rant. Don't worry.
+P உன் வேலை விவரம் கேட்டப்பவும் மியூட்ல தான் இருந்தே.|You were also muted when they asked what you'd done.
+S உன் முப்பது நிமிஷ வேலையை ஒரு நிமிஷத்துல கேட்டுட்டோம்.|We heard all thirty minutes of your work in under a minute.
+
+travel|bus trip travel train ticket tour journey பஸ் பேருந்து சுற்றுலா டிக்கெட் ரயில் பயணம்|ஜன்னல் சீட்|Window seat|டிக்கெட் புக்கிங்|the ticket booking
+S அஞ்சு பேருக்கும் ஜன்னல் சீட் பிடிச்சிட்டேன்!|I got window seats for all five of us!
+R நாம எல்லாரும் பக்கத்துலதானே உட்காரப் போறோம்?|We're still sitting together, right?
+J காலேஜ் டூருக்கு இந்த முறை சிவாதான் டிக்கெட் பொறுப்பு.|Siva's in charge of our college trip tickets this time.
+A லேப்டாப்புல சீட் நம்பரைப் பார்ப்போம். எனக்கு எது?|Let's see the seat numbers on the laptop. Which one's mine?
+P எல்லாருக்கும் ஒரே நம்பர் இருக்கு. இது எப்படி?|We all have the same number. How?
+S ஒவ்வொருத்தருக்கும் தனியா தேடி முதல் சீட்டை எடுத்தேன்.|I searched separately and picked the first seat for everyone.
+R கிளம்புற நேரம் ஒவ்வொருத்தருக்கும் வேற மாதிரி இருக்கே!|Why does each of us have a different departure time?
+J அஞ்சு பேருக்கு அஞ்சு வண்டியா? இது என்ன ஊர்வலமா?|Five vehicles for five friends? Is this a parade?
+A இன்னும் பணம் கட்டல. ஒரே பயணத்துல அஞ்சு பேரையும் சேர்த்துட்டேன்.|We haven't paid yet. I put everyone on one trip.
+P பக்கத்துல சீட் கிடைச்சாச்சு. ஜன்னல் மட்டும் ரெண்டு தான்.|We're sitting together. Only two windows, though.
+S பரவாயில்ல. எனக்கு நடுவுல இருக்கிற சீட்டை குடுங்க.|That's fine. Give me the middle seat.
+R முதல் முறையா உன்னை நடுவுல வெச்சாத்தான் கூட்டிட்டுப் போக முடியுது!|For once we need you in the middle just to keep you with us!
+J ஜன்னலை விட்டுட்டான். இப்போ வண்டியை மட்டும் விடாம இருந்தா சரி.|He's given up the window. Let's hope he doesn't miss the ride.
+
+friendship|friend friendship birthday surprise group நட்பு நண்ப பிறந்தநாள் சர்ப்ரைஸ்|ரகசியக் குழு|The secret group|பிறந்தநாள் திட்டம்|the birthday plan
+P என் பிறந்தநாள் சர்ப்ரைஸுக்கு என்னை ஏன் அட்மின் ஆக்கினீங்க?|Why am I the admin for my own surprise birthday party?
+J அடடா! நம்ம ரகசியக் குழுவுல நீ எப்படி வந்தே?|How did you get into our secret group?
+A பழைய ப்ராஜெக்ட் குரூப்புக்குப் பேரு மட்டும் மாத்தினோம்.|We just renamed the old project group.
+R பிரியங்காவை நீக்கச் சொன்னது யாரு? நீக்கினது யாரு?|Who was meant to remove Priyanka? Who actually did it?
+S நான் வெளிய வந்துட்டேன். அதுதான் எனக்குத் தெரிஞ்சது.|I left the group. That's all I knew how to do.
+P கேக் ஆர்டர் பண்ணச் சொல்லி எனக்கே நினைவூட்டல் வந்திருக்கு.|I even got a reminder to order the cake.
+J அப்போ உனக்கு என்ன பிடிக்கும்னும் தெரிஞ்சிருக்குமே?|Well, you'd know what flavour you like, right?
+P தெரியும். ஏற்கனவே உங்க எல்லாருக்கும் வேலை பிரிச்சாச்சு.|I do. I've already assigned everyone a job.
+A எனக்கு அலங்காரம். சிவாவை திரும்ப உள்ளே சேர்க்கிறது யாரு?|I'm decorating. Who's adding Siva back?
+R நான் சேர்த்துட்டேன். கேக் செலவும் நாங்க பார்த்துக்கிறோம்.|I added him. We'll cover the cake too.
+S இப்போ சர்ப்ரைஸ் என்ன இருக்கு?|What's left of the surprise now?
+P நீங்க நாலு பேரும் சொன்ன நேரத்துக்கு வந்தா அதுதான் சர்ப்ரைஸ்!|If all four of you arrive on time, that'll be the surprise!
+P இந்த முறை செலவை என்னோட கணக்குல எழுதாதீங்க. அது போதும்!|Just leave my name off the bill this year. That's enough!
+
+college|college class campus attendance lab engineering கல்லூரி காலேஜ் வகுப்பு வருகை அட்டெண்டன்ஸ்|ஒரு பேரு அதிகம்|An extra name|வருகைப் பதிவு|the attendance list
+A இந்த லேப்ல ஆறு பேர் இருக்கோம்னு வருது. யாராவது ஒளிஞ்சிருக்கீங்களா?|It says there are six people in this lab. Anyone hiding?
+S நான் ரெண்டு தடவை வந்தேன். நடுவுல வெளிய போனேன்.|I came in twice. I stepped out in between.
+P நம்ம ஐந்து பேரோட வருகைப் பட்டியலை இப்பவே அனுப்பணும்.|We need to submit attendance for the five of us now.
+J ஒவ்வொரு லாகினுக்கும் ஒரு பேரு எடுத்தேன். தப்பே வராது.|I counted one name per login. Can't go wrong.
+R ஆறாவது பேருக்கு ரோல் நம்பர் இல்லையே.|The sixth person has no roll number.
+A பேரு மட்டும் இருக்கு. கெஸ்ட்னு போட்டிருக்கு.|There's a name. It says Guest.
+S பக்கத்து டிபார்ட்மென்ட்ல அந்தப் பேர்ல யாராவது இருக்காங்களா?|Is there a Guest in the next department?
+P நேத்து டெஸ்ட் பண்ண நீ உண்டாக்கின கணக்கு தானே அது?|Isn't that the account you created for testing yesterday?
+J ஆமா! அதை நீக்கிட்டேன். சரியா அஞ்சு பேரு.|Yes! Removed it. Exactly five now.
+R பட்டியலை அனுப்பியாச்சு. கெஸ்ட் எத்தனை நாள் வந்திருக்கு பாரு.|List submitted. Check how often Guest attended.
+A ஒரு நாள் கூட தவறல. தினமும் முதல் ஆளா வந்திருக்கு.|Never missed a day. First one here every morning.
+S அந்தக் கணக்கை எனக்குக் குடுத்திருக்கலாமே. எனக்கு வருகை பத்தல!|You could've given me that account. I'm short on attendance!
+P கல்லூரியில முழு வருகை வாங்கின ஒரே ஆளுக்கு ரோல் நம்பரே இல்ல!|The one student with perfect attendance has no roll number!
+
+everyday|salary சம்பளம் விருந்து tea coffee restaurant everyday money bill lunch dinner shop hotel funny டீ காபி கடை ஹோட்டல் கணக்கு பில் பணம்|ஒரு ரூபாய் யாருக்கு?|Who gets the last rupee?|நேத்தைய பில்|yesterday's bill
+R நேத்து பில்லைப் பிரிச்சோம். எனக்கு மட்டும் எப்படி லாபம்?|We all paid yesterday's bill. Why am I making a profit?
+S லாபம் வந்தா அந்தக் கடையிலேயே தினமும் சாப்பிடலாமே.|If it's profitable, let's eat there every day.
+P லேப்டாப்புல பில்லைக் காட்டு.|Show us what you paid the shop on the laptop.
+A மொத்தம் நூத்தி ஒண்ணு. ஆளுக்கு இருபது ரூபா இருபது காசு.|One hundred and one. Twenty rupees and twenty paise each.
+J நாங்க நாலு பேரும் ஆளுக்கு இருபத்தொண்ணு போட்டோமே!|We each sent twenty-one to avoid the small change.
+R நானும் இருபத்தொண்ணு போட்டேன். இப்ப நாலு ரூபா அதிகம்.|I put in twenty-one too. We're four rupees over.
+S அந்த நாலு ரூபாயை அஞ்சு பேருக்கும் சமமா பிரிச்சிடு.|Then split those four rupees equally among us.
+P அட, மறுபடியும் சில்லறையா?|We started to avoid small change and ended up counting paise!
+A மீதியை அடுத்த பில்லுக்குச் சேர்க்கலாமே.|Let's credit the extra to our next bill.
+R சரி, நாலு ரூபா குழுக் கணக்குல சேர்த்தாச்சு.|Done. Four rupees in the group fund.
+J அதுக்கு யாரு பொறுப்பு? கணக்கு வெச்சுக்க ஆள் வேணுமே.|Who's responsible? Somebody has to keep the books.
+S நாலு ரூபாய்க்கு அஞ்சு டைரக்டர். நம்ம கம்பெனி ஆரம்பிச்சாச்சு!|Five directors for four rupees. Our company is open!
+P அந்த நாலு ரூபாயை வச்சு கணக்கு நோட்டு வாங்காதீங்க!|Please don't spend the four rupees on an account book!

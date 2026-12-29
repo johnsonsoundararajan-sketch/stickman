@@ -1,0 +1,92 @@
+
+0
+R ஒரு விஷயம் மட்டும் சொல்லு. {topic} யார் பொறுப்பு?|Just tell me one thing. Who's in charge of {topic}?
+J நான் தான். ஆனா முடிவு மட்டும் எல்லாரும் சேர்ந்து எடுத்தோம்.|Me. But we all made the decision together.
+A நீ சரியான்னு கேட்டப்ப நான் தலையாட்டினேனா? பின்னாடி திரும்பிப் பார்த்தேன்.|Did I nod when you asked? I turned to look behind me.
+P அப்போ நம்ம குழுவுல ஓட்டு போடுற ஒரே ஆள் ஜான் தான்.|So John is the only registered voter in this group.
+
+0
+S {topic} பத்தி இப்ப பேசுவோம்னு தெரிஞ்சிருந்தா நான் லேட்டா வந்திருப்பேன்.|Had I known we'd discuss {topic}, I'd have come late.
+P நீ ஏற்கனவே லேட்டுதான். நாங்க ஆரம்பிக்கவே உனக்காகக் காத்திருந்தோம்.|You're already late. We waited for you to start.
+S அடுத்த முறை எனக்காகக் காத்திருக்க வேண்டாம். எனக்கு அவ்வளவு மரியாதை எதுக்கு?|Don't wait next time. I don't need that much respect.
+R மரியாதை இல்ல. நீ இல்லாம உன் தப்பை யார்கிட்ட கேக்குறது?|Respect? Who else can explain your mistakes?
+
+0
+A இன்னிக்கு ஒரு விதி. பிரச்சினையைச் சொல்றவங்க தீர்வும் சொல்லணும்.|One rule today. If you raise a problem, bring a solution.
+S அப்படின்னா நான் இப்ப சொன்னதை வாபஸ் வாங்கிக்கலாமா?|In that case, can I withdraw my statement?
+J நல்ல விதி. {topic} பத்தி எல்லாருக்கும் ஒரு வாய்ப்பு கிடைக்கும்.|Good rule. Everyone gets a say about {topic}.
+P உனக்கு மட்டும் ஒரு வாய்ப்பு தான். அதை மறந்துடாதே.|Just remember you only get one turn too.
+
+1
+J லேப்டாப்பை அப்படியே விடுங்க. முதல்ல ஞாபகத்துல இருந்து சொல்லிப் பார்ப்போம்.|Leave the laptop alone. Let's reconstruct it from memory.
+S எனக்கு நேத்து நாலு மணிக்கு ரொம்பப் பசிச்சது ஞாபகம் இருக்கு.|I remember being really hungry at four yesterday.
+R உன்னோட வயித்துக்கும் {topic} விவகாரத்துக்கும் என்ன சம்பந்தம்?|How is your stomach connected to {topic}?
+S அந்த நேரத்துல நீங்க எது சொன்னாலும் சரின்னு சொல்லியிருப்பேன்.|At that hour I'd have agreed to anything you said.
+
+1
+P {topic} சம்பந்தமா கடைசியா யார் என்ன சொன்னீங்க?|What was the last thing we agreed about {topic}?
+A நான் முதல்ல ஒரு முறை சரி பார்ப்போம்னு சொன்னேன்.|I said we should check it once first.
+J நான் அதைக் கேட்டேன். சரின்னு சொன்னது மட்டும் நல்லா கேட்டது.|I heard you. The part about it being right came through clearly.
+R உனக்குப் பிடிச்ச வார்த்தை மட்டும் கேக்குற காதுக்கு என்ன பேரு?|Is there a name for ears that only hear what they like?
+
+1
+R இங்கே பாரு, நம்ம எல்லாரும் ஒவ்வொரு விதமா புரிஞ்சு வெச்சிருக்கோம்.|Look, every one of us understood this differently.
+A அப்போ தனித்தனியா சொல்லுங்க. பதிலை நான் ஒப்பிட்டுப் பார்க்கிறேன்.|Tell me separately. I'll compare the answers.
+S நான் பிரியங்கா பக்கத்துல உட்காரலாமா? ஒப்பிட வசதியா இருக்கும்.|Can I sit next to Priyanka? It'll make comparing easier.
+P பரீட்சை முடிஞ்சும் உனக்கு அந்தப் பழக்கம் போகலையா?|Exams are over. You still haven't lost that habit?
+
+2
+R {topic} பத்தி நம்மகிட்ட யாராவது கேட்டா என்ன சொல்லுவோம்?|What will we say if anyone asks about {topic}?
+J சின்ன தொழில்நுட்பக் கோளாறுன்னு சொல்லலாம். நம்புவாங்க.|A minor technical issue. They'll buy it.
+P என்ன தொழில்நுட்பம்னு கேட்டா என்ன சொல்லுவே?|What technology are you going to blame?
+J அந்தக் கேள்வி வரும்போது நீ பேச ஆரம்பிச்சிடு.|That's your cue to start talking.
+
+2
+A எங்கிருந்து தப்பு வந்ததுன்னு கண்டுபிடிக்க ஒரு வழி இருக்கு.|There's a way to find out how this went wrong.
+J ஒவ்வொரு படியா பின்னாடி போகணும்னு சொல்லப் போறியா?|Are you going to suggest retracing every step?
+A இல்ல. முதல்ல நீ என்ன செஞ்சேன்னு சொல்லு. நேரம் மிச்சம்.|No. Just tell me what you did first. Saves time.
+S நம்ம காலேஜ்ல இதுக்கு ஜான் முறைன்னு பேரு வைக்கலாம்.|Our college could call that the John method.
+
+2
+P இப்படி ஆகும்னு எப்போ முதல்ல சந்தேகம் வந்தது?|When did you first suspect this could happen?
+S நாலு பேரும் ஒரே நேரத்துல என்னைப் பார்த்தப்போ.|When all four of you looked at me together.
+R நீ மட்டும் நாங்க பார்க்கிறதுக்கு முன்னாடியே கதவைப் பார்த்தியே?|Then why were you looking at the door before we turned?
+S வெளியிலிருந்து யாராவது உதவிக்கு வருவாங்களான்னு பார்த்தேன்.|I was hoping someone outside might come to help.
+
+3
+S பேசாம நம்ம சீனியர்கிட்ட ஒரு யோசனை கேக்கலாமா?|Why don't we ask our senior for advice?
+R {topic} பத்தி அவங்ககிட்ட ஏற்கனவே கேட்டேன்.|I already asked her about {topic}.
+A என்ன பதில் வந்தது? ஏதாவது வழி சொன்னாங்களா?|What did she say? Did she have a way out?
+R அவங்க காலத்துலயும் இதே தப்பு நடந்ததாம். நம்ம பேட்ச் மேல நம்பிக்கை வெச்சிருக்காங்க.|Their batch made the same mistake. They're counting on us.
+
+3
+J இதே பிரச்சினை வேற யாருக்காவது வந்தா சுலபமா தீர்த்திருப்பேன்.|I'd have solved this easily if it happened to someone else.
+P சரி. இது எனக்கு வந்த மாதிரி நினைச்சுக்கோ. இப்போ என்ன சொல்லுவே?|Pretend it happened to me. What would you say?
+J பிரியங்கா, உனக்குத் தெரியாததா? ஒண்ணும் கவலைப்படாதே.|Priyanka, you know better than me. Don't worry.
+A இதுக்குப் பேரு ஆறுதல். நமக்கு வேண்டியது ஒரு வழி.|That's consolation. We need a solution.
+
+3
+A பழைய நிலைக்கே திரும்பிப் போயிட்டா என்ன ஆகும்?|What happens if we go back to where we started?
+S அப்போ இந்த அரை மணி நேரம் நடந்ததே இல்லையா?|Then do we get the last half hour back?
+P நடந்ததெல்லாம் உனக்கு ஞாபகம் இருக்கும். அதுதான் வித்தியாசம்.|You'll remember what happened. That's the difference.
+S அப்போ அடுத்த அரை மணி நேரம் நான் என்ன பேசப் போறேன்னும் தெரியுமே!|Then I know what I'll say for the next half hour!
+
+4
+P ஒரு நிமிஷம். இந்த முறை முடிவை யார் சரி பார்க்கப் போறது?|One moment. Who's checking the result this time?
+S நான் பார்க்கிறேன். எனக்குப் புரிஞ்சா எல்லாருக்கும் புரியும்.|I will. If I can understand it, anyone can.
+R நீ இவ்வளவு நேர்மையா பேசுவேன்னு எதிர்பார்க்கலையே.|I wasn't expecting quite that much honesty.
+S அதுக்காகத் தான் முதல் முறையா எனக்கு ஒரு வேலையைக் கொடுத்திருக்கீங்க.|That's what finally got me a job around here.
+
+4
+J சரி, இதைச் சரி பண்ணினவங்களுக்கு இன்னைக்கு டீ என் செலவு.|Tea's on me for whoever fixes this today.
+A நீ இப்போ தான் இதைச் சொல்றே. நான் முன்னாடியே யோசிச்சுட்டேன்.|You're only saying that now. I figured it out earlier.
+R அது சரி, யோசனையைச் சொல்லாம எதுக்குக் காத்திருந்தே?|So what were you waiting for before sharing it?
+A டீ கூட ஒரு வடை கிடைக்குமான்னு பார்த்தேன்.|I was holding out for a fritter with the tea.
+
+4
+S இன்னொரு தடவை ஆரம்பத்துல இருந்து சொல்லட்டுமா? இப்ப எனக்குப் புரிஞ்சிடுச்சு.|Want me to explain it from the top? I've got it now.
+P வேண்டாம். முடிவுல இருந்து ஒரு வரி மட்டும் சொல்லு.|Please don't. Just give us the last sentence.
+S அதான் நான் அப்பவே சொன்னேன்னு சொல்லலாமா?|Can I say that's what I told you all along?
+R அந்த வரியை நாலு பேரும் தயார் பண்ணி வெச்சிருக்கோம்.|All four of us have that line ready.
+
+
