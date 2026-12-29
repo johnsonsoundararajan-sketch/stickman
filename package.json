@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "playwright-core": "1.56.1"
+  },
+  "optionalDependencies": {
+    "@google/genai": "3.12.0"
+  }
+}

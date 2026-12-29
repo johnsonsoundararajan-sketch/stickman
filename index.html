@@ -1,0 +1,85 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href="data:,"><title>Triple Circuit · Video Engine V1</title>
+<style>body{background:#102335;color:#fff9e7;font:16px system-ui;margin:4vw auto;width:min(92vw,1150px)}small,a{color:#78decb;letter-spacing:2px}canvas,img,video{max-width:100%;border-radius:16px}article{width:min(100%,345px)}video{width:100%;height:auto;background:#081b28}h1{letter-spacing:-1px}section{display:flex;gap:20px;flex-wrap:wrap}</style>
+<header><strong><svg width="36" height="34" viewBox="0 0 36 34" aria-hidden="true"><path fill="#ffb049" d="M1 1h32v7H21v24h-7V8H1z"/><path fill="#65d6b8" d="M1 12h9v20H3V19H1zm24 0 11 9-11 10z"/></svg> Triple Circuit</strong><span>VIDEO ENGINE　 /　 V1</span></header><style>
+#stories{--light:#eef6ee;display:block;color:var(--light);margin:22px 0 36px;font-size:15px}
+#stories *{box-sizing:border-box}#stories h1{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:10px 0}
+#stories h2{font-size:21px;margin:0}#stories p{line-height:1.65;margin:9px 0}
+#stories .card{background:#172f43;border:1px solid #345065;border-radius:18px;padding:clamp(15px,2.4vw,28px);margin:18px 0}
+#stories .row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}#stories .between{justify-content:space-between}
+#stories .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:14px}
+#stories label{font-size:13px;letter-spacing:.3px;display:block;color:#bad0de;font-weight:600}
+#stories input,#stories select,#stories textarea{background:#0f2435;color:#fff9e7;font:15px/1.6 system-ui,'Nirmala UI';padding:11px 12px;width:100%;min-width:0;border:1px solid #436175;border-radius:9px;margin:6px 0 12px}
+#stories textarea{font-size:17px;resize:vertical;line-height:1.9}
+#stories button{font:600 14px system-ui;background:#254359;border:1px solid #466378;color:#f8f4e8;border-radius:9px;padding:12px 17px;cursor:pointer}
+#stories button.primary{background:#82e1c4;color:#082b29;border-color:transparent}
+#stories button:hover{filter:brightness(1.12)}#stories :disabled{opacity:.6;cursor:default}
+#stories :focus-visible{outline:3px solid #fac375;outline-offset:2px}
+#stories .quiet{color:#adc7d8;font-size:14px}#stories .tag{display:inline-block;border:1px solid #49766e;color:#86e5c7;border-radius:20px;padding:6px 12px;font-size:13px}
+#stories [hidden]{display:none!important}#stories summary{cursor:pointer;padding:12px 0;color:#83dbcb}
+#stories details{border-top:1px solid #395569;margin-top:12px;overflow-wrap:anywhere}
+#stories #feedback{color:#ffd496;white-space:pre-wrap}
+#stories .shot{padding:12px 0;border-bottom:1px solid #304b60;line-height:1.7}
+#stories .shot b{color:#f4bd7b}#stories .sub{font-size:13px;color:#b7cede}
+#stories .hero{width:100%;display:block;max-height:185px;object-fit:contain;background:#fff4da;border-radius:14px}
+#stories fieldset{padding:0;border:0;min-width:0;margin:0}#stories .row label{flex:1;min-width:150px}
+#stories a{font-size:14px;letter-spacing:0}
+</style>
+<section id="stories">
+<div class="banner"><div><div class="kicker">EPISODE STUDIO</div><h1>Make an episode</h1><p>Write the story, direct the cast and render locally.</p></div><canvas width="1080" height="375" id="castArt" role="img" aria-label="John, Ram, Siva, Priyanka and Aari"></canvas></div>
+<div class="card setup">
+<div class="row between"><h2>Story settings</h2><span id="ready" class="tag">Connecting…</span></div>
+<div class="fields"><label>Episode<select id="episode"></select></label>
+<label>Duration<select id="seconds"><option value="60">1 min · 60s</option><option value="120">2 min · 120s</option><option value="180">3 min · 180s</option></select></label>
+<label>Language<select id="language"><option value="ta">தமிழ் · Tamil</option><option value="en">English</option></select></label>
+<label>Animation style<select id="style"><option>2D</option><option>2.5D</option></select></label>
+<label>Aspect ratio<select id="ratio"><option>9:16</option><option>16:9</option></select></label><label>Resolution<select id="resolution"><option value="1080">1080p · Final</option><option value="720">720p · Draft</option></select></label></div>
+<div class="row"><label>Story source<select id="provider"><option value="offline">Offline procedural composer</option><option value="manual">Manual entry</option><option value="online" disabled>OpenRouter free · not configured</option></select></label>
+<label style="flex:2">Story idea · optional<input id="idea" maxlength="240" placeholder="விடுதி சாப்பாடு, exam, crush, bus trip…"></label></div>
+<p id="sourceNote" class="quiet"></p>
+<details id="diagnostics"><summary id="healthText">Checking renderer…</summary><p id="healthInfo"></p><button id="checkAgain" type="button">Check again</button></details><div id="history"></div>
+<div class="row"><button class="primary" id="generate">Generate Story</button><button id="manual">Write manually</button><button id="offline" hidden>Choose offline</button><button id="retry" hidden>Retry</button></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+</div>
+<details id="castPanel" class="card"><summary>Character voices <span id="castState">Loading voices…</span></summary><div id="voices"></div></details>
+<div id="editor" class="card" hidden>
+<div class="row between"><h2 id="status"></h2><span class="tag" id="runtime"></span></div>
+<p class="quiet" id="synopsis"></p>
+<label>Episode title<input id="episodeTitle" maxlength="100"></label>
+<label>Story and dialogue<textarea id="script" rows="15" spellcheck="false" aria-describedby="instruction"></textarea></label>
+<p class="quiet" id="instruction">Keep the six section headings. Each line starts with a cast member’s name followed by a colon. The last line is saved as the ending.</p>
+<div class="row"><label>Who checks the next group decision?<select id="owner"></select></label><label>Saved revisions<select id="revision"></select></label></div>
+<div class="row"><button id="save">Save Draft</button><button id="confirmStory" class="primary">Confirm Story</button><button id="nextEpisode" hidden>Next episode →</button></div>
+<div id="episodeFilm" hidden>
+<div id="filmControls"><div class="row"><input type="checkbox" hidden id="episodeDraft"><h2>Render episode</h2>
+<input type="checkbox" disabled hidden id="allowEdge"><span>₹0 · Uses approved Voice Studio profiles.</span></div>
+<div class="row"><button class="primary" id="makeEpisode">Generate Video</button><button id="stopEpisode" hidden>Cancel render</button></div></div>
+<progress hidden id="episodeProgressBar" style="width:100%"></progress>
+<p role="status" id="episodeProgress"></p>
+<video controls hidden playsinline id="episodeMovie" style="max-height:68vh"></video>
+<p id="movieInfo"></p><div class="row"><a id="episodeFile" hidden download>Download MP4</a><button id="accept" class="primary" hidden>Accept Episode</button></div>
+</div>
+<p class="quiet" id="acceptNote"></p><p id="edNotice" role="status"></p>
+<details id="plan"><summary>Animation instructions · six story beats</summary><div id="shots"></div><a id="exportPlan" download>Download story and animation JSON ↓</a></details>
+</div></section>
+<script src="renderer/episode.js"></script><script src="renderer/story.js"></script>
+<details class="library"><summary>Sample episodes · Tamil</summary><p><a href="outputs/Episode-40cadd77c9ea453ea7afecd5c44cb4a7.mp4">Episode 1 · 1 min · 2D</a>　·　<a href="outputs/Episode-3e0cd8c9c1c440c2bf1ab0b50b3a1093.mp4">Episode 2 · 2 min · 2.5D</a>　·　<a href="outputs/Episode-31375eeefb28415d96d1e9726ee12a44.mp4">Episode 3 · 3 min · 2D</a></p></details>
+<details class="library"><summary>Earlier Tamil comedy · Tea by voice · 42 s</summary>
+<p><a href="outputs/Cinema-2D-f927c9d9596a.mp4">Watch 2D</a>　·　<a href="outputs/Cinema-2.5D-f927c9d9596a.mp4">Watch 2.5D</a></p>
+</details><details class="library"><summary>Watch the original five-voice Tamil test · 30 seconds</summary><video controls preload="none" src="outputs/Phase4-d4ad5a974e600d.mp4"></video></details><script src="renderer/voices.js"></script>
+<details class="library"><summary>Animation proofs & character rigs</summary>
+<h1>Whose laptop?</h1><p>Phase 02　·　10 seconds　·　30 fps　·　Tamil captions　·　Earlier comparison</p><section id="gallery"></section><script src="renderer/gallery.js"></script><script>for(let clip of clips){let item=document.createElement("article");item.innerHTML=`<video controls preload="none" playsinline src="${clip.url}"></video><p>${clip.label} · ${clip.revision===1?"Previous":"Updated"} · ${clip.sound==="foley"?"Effects only":"Tamil · Edge TTS"}</p><a download href="${clip.url}">Download MP4 ↓</a>`;gallery.append(item)}</script><h1>Cast · Reference V1</h1><img src="assets/lineup.png" alt="Seven character lineup">
+<h2>Rig viewer</h2><style>select{background:#23405a;color:white;border:1px solid #789;border-radius:7px;padding:9px}#controls{gap:12px}#art{width:min(500px,100%);display:block;margin:18px auto}input{width:min(460px,70vw);accent-color:#78decb}</style>
+<section id="controls"></section><canvas id="art"></canvas><center><label>Pose time <input type="range" min="0" max="100" value="40" id="position"></label></center><h2>Turnaround & acting</h2><img id="turns"><img id="poses">
+<script src="renderer/designs.js"></script><script src="renderer/actions.js"></script><script src="renderer/camera.js"></script><script src="renderer/rig.js"></script><script src="renderer/lab.js"></script>
+<script src="renderer/director.js"></script>
+
+<script src="renderer/studio.js"></script>
+</details>
+<script src="renderer/voicefilm.js"></script>
+
+
+<script src="renderer/garden.js"></script><script src="renderer/children.js"></script><script src="renderer/blocking.js"></script><script src="renderer/storybook.js"></script>
+
+<script src="renderer/sets.js"></script><script src="renderer/cinema.js"></script>
+
+<link rel="stylesheet" href="renderer/studio.css"><script src="renderer/release.js"></script>

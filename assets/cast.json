@@ -1,0 +1,65 @@
+[
+  {
+    "id": "john",
+    "name": "John",
+    "sheet": 1,
+    "source": "John_stickman (1).png",
+    "sha256": "87e6ddfd32f59ef1321fcaad988fc23d93a071c78946071a3758afaa937cfba7",
+    "version": 1,
+    "role": "lead"
+  },
+  {
+    "id": "ram",
+    "name": "Ram",
+    "sheet": 7,
+    "source": "Ram_stickman (2).png",
+    "sha256": "c58b9f13a92ddee65804eeb41a4acadb94820471a9d695b5f40512219e201599",
+    "version": 1,
+    "role": "lead"
+  },
+  {
+    "id": "siva",
+    "name": "Siva",
+    "sheet": 3,
+    "source": "Siva_stickman (4).png",
+    "sha256": "97b6ea2c4fb103846950b7af7b884049023ac3ade521641f9a61bc57b1a1acdc",
+    "version": 1,
+    "role": "lead"
+  },
+  {
+    "id": "priyanka",
+    "name": "Priyanka",
+    "sheet": 6,
+    "source": "Priyanka_stickman (7).png",
+    "sha256": "1152532fb3427f53bec69cd8b03781f01878694c667a1c5ec8eab5f4d8e0fb67",
+    "version": 1,
+    "role": "lead"
+  },
+  {
+    "id": "aari",
+    "name": "Aari",
+    "sheet": 2,
+    "source": "Aari_stickman (3).png",
+    "sha256": "80141eadf47da5484e69b7e25c3083c096826aa8da1644cea448e8bab4fa766f",
+    "version": 1,
+    "role": "lead"
+  },
+  {
+    "id": "senior",
+    "name": "Senior",
+    "sheet": 5,
+    "source": "Senior_stickman (6).png",
+    "sha256": "8a2cad5099490859a5048c5a11a3fc2a90fb1e385db13059017707836d09446e",
+    "version": 1,
+    "role": "support"
+  },
+  {
+    "id": "meera",
+    "name": "Meera",
+    "sheet": 4,
+    "source": "Meera_stickman (5).png",
+    "sha256": "dc1b66de3840be826a250d57e835d1129c727bb619045752bb8d556acf1834a6",
+    "version": 1,
+    "role": "support"
+  }
+]

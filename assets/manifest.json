@@ -1,0 +1,189 @@
+{
+  "lineup": {
+    "w": 2100,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "51b3d6ed6278bd00f9b4a18864e5478d62b3e85af0cf217862ee4807347aea90"
+  },
+  "john": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "711a1c5bc77bf81daef8ccf8bc984359fcad133a662940ccf88453d0ed121c58"
+  },
+  "ram": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "8c51876c8ece05d737de13e4da2970b120bc5e69ed98203f2c6f42a53f820a93"
+  },
+  "siva": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "c60b0306f58c1929cfc9564837c78457296d077f8dc7beb1f0f57593931dded6"
+  },
+  "priyanka": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "5b3cb7275df418c03cd3d418bcc4802d9838f5dc3a48cf38d65268e77e4563de"
+  },
+  "aari": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "09adecfddbb12e4396c480dcae6182a8d3681d3f045082f45cf84dc1bf0879d9"
+  },
+  "senior": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "f38f866505989b064dc55530f19c884f9de904c6a663a8b186e9104559f10bc8"
+  },
+  "meera": {
+    "w": 1500,
+    "h": 740,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "2452387ab6975f05c2c36f2fc8ef10a2949652b40572bd8c0d9e02d13307abc6"
+  },
+  "john-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "92001e15969aa7cf3de588e753a917785d715abd98c032404864213baa290f37"
+  },
+  "ram-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "d00093a003e5f0562809c5cf66d4f2ddfabbb4e3105a81b86055b0cbabf64d9f"
+  },
+  "siva-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "503dde08b1b0cdfca6048403fc900be30a9671eee31aab6544f75a0a44cc23be"
+  },
+  "priyanka-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "ff5fafc92e1f8381aa34c987bbb562cc705923c7244cd17605bb1996a0de9817"
+  },
+  "aari-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "b6e7e9fc6784f708868bcd02f311e1efac7d34b711ef9b7b50cfc5101aac682a"
+  },
+  "senior-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "242e542064be8ec85e687ff95568e45671d6f15257bf7ce2c32f406b46b39eb3"
+  },
+  "meera-poses": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "39aa3368bf692b14d8abc0b3b2c24e9896b8c159a4792b2ff69fbe0e6a0b564b"
+  },
+  "charts": {
+    "w": 1500,
+    "h": 1320,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "92001e15969aa7cf3de588e753a917785d715abd98c032404864213baa290f37"
+  },
+  "lab": {
+    "w": 720,
+    "h": 1280,
+    "version": "reference-v1",
+    "origin": "Original Canvas vectors, project use",
+    "modes": [
+      "2D",
+      "2.5D"
+    ],
+    "sha256": "87f0474efc0554a4e0da5ef54d4f6bcce0a380f3eaa36dc10a0ff4528f2de1a5"
+  }
+}
